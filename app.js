@@ -3,7 +3,7 @@
    fichas desde Google Books y Open Library, novedades desde news.json (GitHub Actions). */
 'use strict';
 {
-const VERSION='1.5.1';
+const VERSION='1.5.2';
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>String(s??'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim();
@@ -68,7 +68,7 @@ function activeLoans(t){return S.loans.filter(l=>l.tipo===t&&!l.devuelto&&!l.adq
 function lentMap(){const m=new Map();for(const l of activeLoans('prestado'))if(l.bookId)m.set(l.bookId,l);return m}
 function coverSrc(b){return okImg(b.portada)?b.portada:okUrl(b.portadaUrl)?b.portadaUrl:''}
 function cover(b,cls='',lent){const src=coverSrc(b);
-  return `<div class="cv ${cls}${src?' ph':''}" style="--c:${clr(b)}"><span class="ct">${esc(b.titulo||'Sin título')}</span><span class="ca">${esc(b.autor||'')}</span>${src?`<img src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.remove('ph');this.remove()">`:''}${b.leido?`<span class="rd" title="Leído">${ic('check')}</span>`:''}${b.ebook?.sha&&cls!=='mini'?`<span class="ebb" title="Tiene libro electrónico">${ic('reader')}</span>`:''}${lent?'<span class="stamp">Prestado</span>':''}</div>`}
+  return `<div class="cv ${cls}${src?' ph':''}" style="--c:${clr(b)}"><span class="ct">${esc(b.titulo||'Sin título')}</span><span class="ca">${esc(b.autor||'')}</span>${src?`<img src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.remove('ph');this.remove()">`:''}${b.id&&store.books[b.id]===b?(b.leido?`<span class="rd si" title="Leído" role="img" aria-label="Leído">${ic('check')}</span>`:`<span class="rd no" title="Por leer" role="img" aria-label="Por leer">${ic('bookmark')}</span>`):''}${b.ebook?.sha&&cls!=='mini'?`<span class="ebb" title="Tiene libro electrónico">${ic('reader')}</span>`:''}${lent?'<span class="stamp">Prestado</span>':''}</div>`}
 function download(name,text,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500)}
 
 /* ================= ISBN y catálogos ================= */
@@ -304,8 +304,9 @@ function filtered(){
   const arr=S.books.filter(b=>(!q||norm([b.titulo,b.autor,b.editorial,b.genero,b.isbn].join(' ')).includes(q)||(qd.length>3&&(b.isbn||'').includes(qd)))&&(!S.fGen||(b.genero||'')===S.fGen)&&(!S.fFmt||b.formato===S.fFmt)&&(S.fLeido==='all'||(S.fLeido==='si')===!!b.leido));
   const k=S.sort,d=S.dir;const val=b=>k==='anio'?(+b.anio||null):k==='valoracion'?(+b.valoracion||0):(b[k]||null);
   return arr.sort((a,b)=>{const va=val(a),vb=val(b);if(va===vb||va==null&&vb==null)return coll.compare(a.titulo||'',b.titulo||'');if(va==null)return 1;if(vb==null)return -1;return (typeof va==='number'?va-vb:coll.compare(String(va),String(vb)))*d})}
+const estadoTag=b=>b.leido?`<span class="tag si">${ic('check')}Leído</span>`:`<span class="tag no">${ic('bookmark')}Por leer</span>`;
 function card(b,lm){return `<button type="button" class="bk" data-id="${esc(b.id)}">${cover(b,'',lm.get(b.id))}<span class="bt">${esc(b.titulo||'Sin título')}</span><span class="ba">${esc(b.autor||'Autor desconocido')}${b.anio?' · '+esc(b.anio):''}</span>${stars(b.valoracion)}</button>`}
-function rowL(b,lm){const l=lm.get(b.id);return `<tr data-id="${esc(b.id)}"><td class="cvc">${cover(b,'mini')}</td><td class="t">${esc(b.titulo||'Sin título')}</td><td>${esc(b.autor)}</td><td class="num">${esc(b.anio||'')}</td><td>${esc(b.editorial)}</td><td>${esc(b.formato)}</td><td>${stars(b.valoracion)}</td><td>${l?'<span class="tag red">Prestado</span>':b.leido?'<span class="tag">Leído</span>':'<span class="tag">Por leer</span>'}</td></tr>`}
+function rowL(b,lm){const l=lm.get(b.id);return `<tr data-id="${esc(b.id)}"><td class="cvc">${cover(b,'mini')}</td><td class="t">${esc(b.titulo||'Sin título')}</td><td>${esc(b.autor)}</td><td class="num">${esc(b.anio||'')}</td><td>${esc(b.editorial)}</td><td>${esc(b.formato)}</td><td>${stars(b.valoracion)}</td><td>${estadoTag(b)}${l?' <span class="tag lent">Prestado</span>':''}</td></tr>`}
 const EMPTY_SVG=`<svg viewBox="0 0 260 120" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 104h240" stroke-width="5"/><rect x="40" y="40" width="22" height="64" rx="2"/><rect x="66" y="28" width="18" height="76" rx="2"/><path d="m92 104 34-58 16 9-34 58"/><path d="M48 52h6M71 40h8"/><rect x="190" y="54" width="20" height="50" rx="2" stroke-dasharray="5 5"/><rect x="214" y="46" width="16" height="58" rx="2" stroke-dasharray="5 5"/></svg>`;
 function renderShelf(){
   $('#sort').value=S.sort;$('#dirtxt').textContent=S.sort==='anio'||S.sort==='fechaAdq'?(S.dir>0?'Antiguos':'Recientes'):S.sort==='valoracion'?(S.dir>0?'Menos':'Más'):(S.dir>0?'A–Z':'Z–A');
@@ -346,7 +347,7 @@ function fullFicha(b,lent){const v=x=>x!=null&&String(x).trim()!==''?esc(String(
   const r=b.ebook?.sha?readOf(b.id):null;
   const rows=[['Título',v(b.titulo)],['Autor',v(b.autor)],['Año de publicación',v(b.anio)],['Editorial',v(b.editorial)],['Número de edición',v(b.edicion)],['ISBN',v(b.isbn)],['Género',v(b.genero)],['Tipo de edición',v(b.formato)],
     ['Fecha de adquisición',v(fmtD(b.fechaAdq))],['Valoración',+b.valoracion?`${'★'.repeat(+b.valoracion)}${'☆'.repeat(5-b.valoracion)} <span class="nd">(${b.valoracion} de 5)</span>`:'<span class="nd">Sin valorar</span>'],
-    ['Estado',b.leido?'Leído':'Por leer'],['Préstamos',prest+(rec?`. Te lo prestó ${esc(rec.persona)} y se quedó en tu colección el ${fmtD(rec.adquirido)}`:'')],
+    ['Estado',estadoTag(b)],['Préstamos',prest+(rec?`. Te lo prestó ${esc(rec.persona)} y se quedó en tu colección el ${fmtD(rec.adquirido)}`:'')],
     ['Libro electrónico',b.ebook?.sha?`${b.ebook.tipo.toUpperCase()} · ${fmtSize(b.ebook.tam)}${r?` · ${Math.round((r.pct||0)*100)} % leído`:''}`:'<span class="nd">No</span>'],
     ['Notas',b.notas?`<span class="pre">${esc(b.notas)}</span>`:'<span class="nd">—</span>'],['Registrado',v(fmtD(dayOf(b.creado)))],['Última modificación',v(fmtD(dayOf(b.actualizado)))]];
   return `<dl class="meta fullmeta">${rows.map(([k,x])=>`<dt>${k}</dt><dd>${x}</dd>`).join('')}</dl>${['anio','editorial','edicion','isbn','genero','formato','fechaAdq'].some(k=>!b[k])?'<p class="note-s">Lo que sale con «—» se completa con <b>Editar</b>.</p>':''}`}
@@ -357,7 +358,7 @@ function openDetail(id){
     <p class="det-a">${esc(b.autor||'Autor desconocido')}</p>
     <dl class="meta">${row('Año',b.anio)}${row('Editorial',b.editorial)}${row('Género',b.genero)}${row('Tipo',b.formato)}</dl>
     <span class="lbl">Tu valoración</span><div class="sin" id="dsin">${[1,2,3,4,5].map(v=>`<button type="button" data-v="${v}" class="${v<=(+b.valoracion||0)?'on':''}" aria-label="${v} de 5">★</button>`).join('')}</div>
-    <label class="sw"><input type="checkbox" id="dleido" ${b.leido?'checked':''}> Leído</label>
+    <label class="sw estado"><input type="checkbox" id="dleido" ${b.leido?'checked':''}><span class="e-si">Leído</span><span class="e-no">Por leer</span></label>
     ${lent?`<p class="lentnote">Prestado a ${esc(lent.persona)} desde el ${fmtD(lent.fechaPrestamo)}</p>`:''}
     ${b.notas?`<p class="notes clamp">${esc(b.notas)}</p>`:''}</div></div>
     <details class="full" id="dfull" ${fullOpen()?'open':''}><summary><span class="mas">Ver ficha completa</span><span class="menos">Ocultar ficha completa</span>${ic('right')}</summary>${fullFicha(b,lent)}</details>
@@ -367,7 +368,7 @@ function openDetail(id){
     let rating=+b.valoracion||0;
     sh.querySelector('#dfull').addEventListener('toggle',e=>{try{localStorage.setItem('exlibris-ficha-completa',e.target.open?'1':'0')}catch(x){}});
     sh.querySelector('#dsin').addEventListener('click',e=>{const x=e.target.closest('button');if(!x)return;const v=+x.dataset.v;rating=v===rating?0:v;$$('#dsin button',sh).forEach(s=>s.classList.toggle('on',+s.dataset.v<=rating));patchRec('books',b.id,{valoracion:rating})});
-    sh.querySelector('#dleido').addEventListener('change',e=>{patchRec('books',b.id,{leido:e.target.checked});toast(e.target.checked?'Marcado como leído':'Marcado como por leer')});
+    sh.querySelector('#dleido').addEventListener('change',e=>{patchRec('books',b.id,{leido:e.target.checked});const rd=sh.querySelector('.det .cv .rd'),si=e.target.checked;if(rd){rd.className='rd '+(si?'si':'no');rd.title=si?'Leído':'Por leer';rd.setAttribute('aria-label',rd.title);rd.innerHTML=ic(si?'check':'bookmark')}toast(e.target.checked?'Marcado como leído':'Marcado como por leer')});
     sh.querySelector('.ebrow').addEventListener('click',e=>{const a=e.target.closest('[data-a]')?.dataset.a;if(a==='leer'){closeSheet(true);EB.open(b.id)}else if(a==='ebadd'){closeSheet(true);EB.pick(b.id)}else if(a==='ebrm'){closeSheet(true);EB.remove(b.id)}});
     sh.querySelector('#dfoot').addEventListener('click',e=>{const a=e.target.closest('[data-a]')?.dataset.a;if(!a)return;
       if(a==='edit')bookForm(store.books[b.id]);else if(a==='lend')loanForm(null,{tipo:'prestado',bookId:b.id});
@@ -399,7 +400,7 @@ function bookForm(b,preset={}){
      <label class="f"><span>Fecha de adquisición</span><input type="date" data-k="fechaAdq" value="${esc(e.fechaAdq??(isNew?today():''))}"></label>
      <div class="f full"><span>Tipo de edición</span><div class="opts">${FORMATOS.map(f=>`<label class="opt"><input type="radio" name="formato" data-k="formato" value="${f}" ${e.formato===f?'checked':''}><span>${f}</span></label>`).join('')}</div></div>
      <div class="f"><span>Valoración personal</span><div class="sin" id="fsin">${[1,2,3,4,5].map(v=>`<button type="button" data-v="${v}" aria-label="${v} de 5">★</button>`).join('')}</div></div>
-     <div class="f"><span>Estado</span><label class="sw"><input type="checkbox" id="fleidoc" ${e.leido?'checked':''}> Leído</label></div>
+     <div class="f"><span>Estado</span><label class="sw estado"><input type="checkbox" id="fleidoc" ${e.leido?'checked':''}><span class="e-si">Leído</span><span class="e-no">Por leer</span></label></div>
      <div class="f full"><span>Portada</span><div class="pc" id="pc"></div></div>
      <label class="f full"><span>Notas</span><textarea data-k="notas" placeholder="Dedicatoria, de quién fue, dónde lo compraste…">${esc(e.notas)}</textarea></label>
    </div>

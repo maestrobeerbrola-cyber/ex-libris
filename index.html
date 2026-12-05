@@ -441,6 +441,30 @@ a.btn{color:var(--ink)}a.btn.pri{color:#fff}
 .full .note-s{margin:-6px 14px 14px}
 .fullmeta .nd{color:var(--mute)}
 .fullmeta .pre{white-space:pre-wrap}
+
+/* estado de lectura: rojo = leído, verde = por leer */
+:root{--leido:light-dark(#c62828,#ff8a80);--leidobg:light-dark(#fdecea,#3d1a18);--porleer:light-dark(#1b7a3a,#6fdc94);--porleerbg:light-dark(#e3f3e8,#13301e)}
+.rd.si{background:#c62828;color:#fff}
+.rd.no{background:#1b7a3a;color:#fff}
+.rd.no .ic{stroke-width:2.4}
+.cv:has(>.rd)>.ct{margin-right:26px}
+.tag{display:inline-flex;align-items:center;gap:4px}
+.tag .ic{width:14px;height:14px;stroke-width:2.6;position:static;transform:none}
+.tag.si{background:var(--leidobg);color:var(--leido)}
+.tag.no{background:var(--porleerbg);color:var(--porleer)}
+.tag.lent{background:var(--panel);color:var(--accent)}
+.sw.estado{color:var(--porleer)}
+.sw.estado input{background:#1b7a3a}
+.sw.estado input:checked{background:#c62828}
+.sw.estado:has(input:checked){color:var(--leido)}
+.sw.estado .e-si,.sw.estado:has(input:checked) .e-no{display:none}
+.sw.estado:has(input:checked) .e-si{display:inline}
+.seg .dot{width:10px;height:10px;border-radius:50%;flex:none}
+.seg .e-si .dot{background:#c62828}.seg .e-no .dot{background:#1b7a3a}
+.seg button.e-si[aria-pressed=true]{background:#c62828;color:#fff}
+.seg button.e-no[aria-pressed=true]{background:#1b7a3a;color:#fff}
+.seg button[aria-pressed=true] .dot{background:#fff}
+.fullmeta .tag{font-size:14px}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script>
@@ -477,6 +501,7 @@ addEventListener('error',function(e){if(!boot||!e.filename||!/\/(app|config)\.js
 <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .6-7.96A6 6 0 0 0 6.1 9.2 4.5 4.5 0 0 0 7 18z"/></symbol>
 <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></symbol>
 <symbol id="i-reader" viewBox="0 0 24 24"><path d="M12 6.6C10 5.1 7.2 4.6 4 5v13c3.2-.4 6 .1 8 1.6 2-1.5 4.8-2 8-1.6V5c-3.2-.4-6 .1-8 1.6z"/><path d="M12 6.6v13"/></symbol>
+<symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M7 3.5h10v17l-5-3.6-5 3.6z"/></symbol>
 <symbol id="i-left" viewBox="0 0 24 24"><path d="m14.5 5.5-6.5 6.5 6.5 6.5"/></symbol>
 <symbol id="i-right" viewBox="0 0 24 24"><path d="m9.5 5.5 6.5 6.5-6.5 6.5"/></symbol>
 </svg>
@@ -526,7 +551,7 @@ addEventListener('error',function(e){if(!boot||!e.filename||!/\/(app|config)\.js
         <div class="frow">
           <label><span class="vh">Tipo de edición</span><select id="ffmt"></select></label>
           <div class="seg" role="group" aria-label="Estado de lectura" id="fleido">
-            <button type="button" data-v="all">Todos</button><button type="button" data-v="si">Leídos</button><button type="button" data-v="no">Por leer</button>
+            <button type="button" data-v="all">Todos</button><button type="button" data-v="si" class="e-si"><i class="dot" aria-hidden="true"></i>Leídos</button><button type="button" data-v="no" class="e-no"><i class="dot" aria-hidden="true"></i>Por leer</button>
           </div>
           <button type="button" class="link" id="fclear">Quitar filtros</button>
         </div>
@@ -642,7 +667,7 @@ addEventListener('error',function(e){if(!boot||!e.filename||!/\/(app|config)\.js
 </div>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="config.js?v=1.5.1"></script>
-<script src="app.js?v=1.5.1"></script>
+<script src="config.js?v=1.5.2"></script>
+<script src="app.js?v=1.5.2"></script>
 </body>
 </html>
