@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T11:49:59.703Z",
+ "actualizado": "2026-12-28T14:22:14.577Z",
  "fuentes": [
   "Zenda",
   "Babelia (El País)",
@@ -14,6 +14,206 @@
   "Google Noticias"
  ],
  "items": [
+  {
+   "titulo": "Una de vampiros",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/una-de-vampiros/",
+   "fecha": "2026-12-28",
+   "categoria": "Noticias",
+   "resumen": "La entrada Una de vampiros aparece primero en Zenda ."
+  },
+  {
+   "titulo": "Mi memorabilia también se juega",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/mi-memorabilia-tambien-se-juega/",
+   "fecha": "2026-12-28",
+   "categoria": "Noticias",
+   "resumen": "También lo son los cómics. Poco escribo por aquí sobre cómics con lo que significan para mí. Los colecciono. Los busco. Los leo. Los atesoro. Los sueño. Los veo cuando trabajo. Siempre a mi lado, o cerca de mí. Cuando…"
+  },
+  {
+   "titulo": "Hilar palabras para tejer libros",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/hilar-palabras-para-tejer-libros/",
+   "fecha": "2026-12-28",
+   "categoria": "Noticias",
+   "resumen": "Este ensayo explora el papel de las mujeres y las divinidades femeninas en la historia y la mitología nórdicas. Desde las figuras prehistóricas hasta las valquirias, las nornas y diosas como Freyja o Frigg, la autora…"
+  },
+  {
+   "titulo": "Zenda recomienda: Munda, de Juan Cárdenas",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/zenda-recomienda-munda-de-juan-cardenas/",
+   "fecha": "2026-12-28",
+   "categoria": "Noticias",
+   "resumen": "La propia editorial apunta, a propósito del libro: “La escritura de cualquier libro es un proceso en constante mutación que podría llegar a ser inacabable. Son infinitos los retoques y los añadidos, los flujos y los…"
+  },
+  {
+   "titulo": "Un salto hacia la luz desde las tinieblas del poder",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/un-salto-hacia-la-luz-desde-las-tinieblas-del-poder/",
+   "fecha": "2026-12-28",
+   "categoria": "Noticias",
+   "resumen": "Una cita del eslavo Maksim Gorki (“Las personas son troncos, raíces, piedras, te tropiezas con ellas y a veces te dañan”) encabeza una historiografía que nos deja con ganas de más. Punto de partida hacia la evolución de…"
+  },
+  {
+   "titulo": "Infancia, Adolescencia, Juventud, de Lev Tolstói",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/infancia-adolescencia-juventud-de-lev-tolstoi/",
+   "fecha": "2026-12-28",
+   "categoria": "Novedades editoriales",
+   "resumen": "Mucho antes de publicar sus monumentales obras maestras, el joven Tolstói inició su trayectoria literaria con este ambicioso tríptico novelístico. Tres piezas en las que elaboraba en clave de ficción su propia biografía…"
+  },
+  {
+   "titulo": "5 poemas de De un tiempo, en algún lugar, de Sebastián Candado",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/5-poemas-de-de-un-tiempo-en-algun-lugar-de-sebastian-candado/",
+   "fecha": "2026-12-28",
+   "categoria": "Noticias",
+   "resumen": "Este libro reúne una poesía íntima, honesta y comprometida del “poeta oculto por más de cuarenta años” que, además, trabajó como doctor, siendo el médico que diagnosticó el cáncer a Camarón de la Isla. Sus versos…"
+  },
+  {
+   "titulo": "‘Munda’, Juan Cárdenas se descodifica y recodifica en una fabulosa novela",
+   "fuente": "Babelia (El País)",
+   "url": "https://elpais.com/babelia/2026-12-28/munda-juan-cardenas-se-descodifica-y-reorganiza-en-una-fabulosa-novela.html",
+   "fecha": "2026-12-28",
+   "categoria": "Noticias",
+   "resumen": "El planteamiento tiene algo de juego formal y, sobre todo, mucho de ceremonia transformativa en la que un desorden inesperado del cuerpo provoca otro desorden, el del discurso"
+  },
+  {
+   "titulo": "Los libros más esperados de enero de 2027: las novedades literarias para empezar el año",
+   "fuente": "Librotea (elDiario.es)",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOE9Ud0pXLVB6NnJnM1FRUWhDNkNwNXFTVnlTNFRhRTQ3Ty1nR2gyX3AzVVVrUFAxMWstT3c4VUpiRlJ1LUFDTFNqakV5OTRqMnlDRFZqYlRsUGtpb3IyR2Y0aGItWENZSGk0bnFkbUtSXzZTLWhSNUVoenJNU2ZWdmFtSndDR3BoT1o2SGNPOXdqR0JoYWN3a0JHdEItZDhBb0t3?oc=5",
+   "fecha": "2026-12-28",
+   "categoria": "Novedades editoriales",
+   "resumen": ""
+  },
+  {
+   "titulo": "Flor de greguerías: teatro familiar en La Abadía",
+   "fuente": "Todoliteratura",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTjZVVloydmJzRDZUMjd4Q3p6SzBqU1ExZFZZWTFBTmo3S3RuTkdBc2NUc2pqeFR4d1B1b2VsY2NoaUpKWnNTZ1VITVk4dmFEeHd5eEZ3TFVKeVZNZGhXbGNscDhja2xtbzVNd0tuMTRxOENPd3MxYlR2cV9hcnM2MHp0VnQ?oc=5",
+   "fecha": "2026-12-28",
+   "categoria": "Noticias",
+   "resumen": ""
+  },
+  {
+   "titulo": "Especiales de «Un día, una obra» en la BVMC",
+   "fuente": "Biblioteca Virtual Miguel de Cervantes",
+   "url": "https://blog.cervantesvirtual.com/especiales-de-un-dia-una-obra-en-la-bvmc/",
+   "fecha": "2026-12-28",
+   "categoria": "Noticias",
+   "resumen": "Hace unos años creamos en la Biblioteca Virtual Miguel de Cervantes unos especiales para redes sociales que bautizamos con el nombre de «Un día, una"
+  },
+  {
+   "titulo": "El mercado de los pedacitos de santo",
+   "fuente": "Jot Down",
+   "url": "https://www.jotdown.es/2026/12/el-mercado-de-los-pedacitos-de-santo/",
+   "fecha": "2026-12-28",
+   "categoria": "Noticias",
+   "resumen": "En la décima novela de la sexta jornada del Decamerón, un fraile llamado Cipolla anuncia a los habitantes de una localidad toscana que, al término del sermón que tiene previsto pronunciar aquella tarde, les mostrará una…"
+  },
+  {
+   "titulo": "María Fernanda Ampuero: “Llevo 21 años en España y es la primera vez que tengo miedo”",
+   "fuente": "La Vanguardia Cultura",
+   "url": "https://www.lavanguardia.com/cultura/20261228/11712875/maria-fernanda-ampuero-la-puerta-de-no-retorno-esclavitud-migracion-espana-miedo.html",
+   "fecha": "2026-12-28",
+   "categoria": "Noticias",
+   "resumen": "La escritora reflexiona sobre migración y esclavitud en su libro 'La puerta de no retorno', ilustrado por Lynn Atieno"
+  },
+  {
+   "titulo": "Alba Muñoz: “Me encantaría poder decir que no quiero ser madre sin dar explicaciones”",
+   "fuente": "La Vanguardia Cultura",
+   "url": "https://www.lavanguardia.com/cultura/20261228/11717696/alba-munoz-puerta-fuego-decir-no-quiero-ser-madre-sin-dar-explicaciones.html",
+   "fecha": "2026-12-28",
+   "categoria": "Novedades editoriales",
+   "resumen": "La escritora publica 'La puerta de fuego', un ensayo breve sobre la no maternidad como decisión compleja y, a la vez, como una forma de supervivencia frente a la precariedad"
+  },
+  {
+   "titulo": "'El favor que me pides' de Tino de la Torre.",
+   "fuente": "Ayuntamiento de Madrid",
+   "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNVUpubmZ6YktpMjRhc0p5Vnh3ZGhndmZVbFB3SEQ0UXBzOS1jOG1JRWVPdnVGNDZKcXhQSDFCTDFfMll4Y3ZZVXVjV3V4Sk1tQktpSnJkN09FWHJGZ081c2ZrS1FHWTlDOGdhZmk2RTlFdHJGV042NEpfc3RNNURHamxEYUJ1aDZVTUIwYk1DREVFR3hLaVFiRUplcXRLZDVwMWxtYTltZmRqalg0anhFNlFWR0IwdWZDVzdXcGZDMGdwUzVMNlRpcXlNNzgxYlZKZGhlS0JaaFdJbU9zeU1IaE9EdHpBR2RHTjE5a0Y2MWpMOXJrNkY0LVVoQlBzYkxWalBvMGhEaGJEcW1UbC1aT3VXVFhGWVNWQWI2WURxdkNpeEd6N21lNDR1cS1vQlI4MVgtZVFsalJwc1FDS0h6OVFLRTYwMjRJZVFSd0pPU3VBblpQeGpGRUxiVEYtTVctcGhIeFd6Y2xXWThTdmM3MUQ5X1hCdXFmbG1KZlU4M0F5dHlpbjRSVWNkRQ?oc=5",
+   "fecha": "2026-12-28",
+   "categoria": "Novedades editoriales",
+   "resumen": ""
+  },
+  {
+   "titulo": "28 de diciembre de 1936: Muere John Cornford",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/28-de-diciembre-de-1936-muere-john-cornford/",
+   "fecha": "2026-12-27",
+   "categoria": "Noticias",
+   "resumen": "Para conmemorar el 90º aniversario de la Guerra Civil, José Ángel Mañas recrea en Zenda, día por día en esta sección, lo que aconteció en 1936, quizá el año más trascendental de toda la historia reciente de España. La…"
+  },
+  {
+   "titulo": "Ha nacido Kixmi",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/ha-nacido-kixmi/",
+   "fecha": "2026-12-27",
+   "categoria": "Noticias",
+   "resumen": "Los gentiles, aquellos seres gigantes de la mitología vasca, herreros, carboneros, agricultores, vieron una gran nube luminosa. El más anciano gritó un anuncio terrible: “¡Ha nacido Kixmi! Nuestra era ha terminado”. Los…"
+  },
+  {
+   "titulo": "Y los bárbaros galopan saqueando el Imperio",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/y-los-barbaros-galopan-saqueando-el-imperio/",
+   "fecha": "2026-12-27",
+   "categoria": "Premios",
+   "resumen": "En el año 2023, el escritor y funcionario canario José Zoilo Hernández (Tenerife, 1977) fue galardonado con el Premio EDHASA de Narrativas Históricas, en su séptima edición, por su novela La frontera de piedra. En ella…"
+  },
+  {
+   "titulo": "Largo das Almas, la nueva novela de Diego Doncel",
+   "fuente": "Todoliteratura",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZVFQV2lZMWxyUGhoWm9vR1NzQjZEWENwUHN0MkNiTlppWUFYZlFSbkJIWHUtMnBUMGtlUVdhR2FGOWJrSDZfMktfM2licGZzN0xlX3BDSGJKeGdSbm9RM2diaUwtMVJQd0diTExZUUo0YmZMdng0M01DeEh2eWFQTXdEYS14bm5rekpHbmNkTjdVM3BjMFdfRXFFYm1PZklmQ19GbUJ3TkczbEtUNlBfanpHQXAyZW9xaEVIYXN2UmVCWDJjQmk3YjBzbmtPWmZ5WGVaNFVjbFVVQQ?oc=5",
+   "fecha": "2026-12-27",
+   "categoria": "Novedades editoriales",
+   "resumen": ""
+  },
+  {
+   "titulo": "Blas de Lezo: trayectoria y obras sobre el marino",
+   "fuente": "Todoliteratura",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRTNZN2VhZWFtT2k4UnNJdUF2el9TUmxnTlAwRHhGU1FvZTZWQnpKdFBUeDJMNklYcmtwU2pyMk1sOEEtMGxLbENLdHNtYTVZUTR5Mm10bkdfQ0hRaDlxRWw4ZG1pX0FoNnRfdEJFU3JMN2tnV0dIX2Z3aXFMY2hlNXdveWNBVlV1Zm1ham0wcnMzSm15VHNfSklZakhieHdoSUgxVmpjb0V2U0VOQ3kwRklXMjJBMkxNYXhvZFRiN3hEXzNFNXBFVm4xanRwWDkzaUhMbldZZWVaYkp6bUhkMnotRTZYWVJFM0V0eWtCTVdzcnhZSm8xajlQd2NYU2JsS0pWV2Y3ZTBueDdkcGFCbXBGUm94dw?oc=5",
+   "fecha": "2026-12-27",
+   "categoria": "Noticias",
+   "resumen": ""
+  },
+  {
+   "titulo": "Irene Márquez, la dibujante que se obsesionó tanto que escribió 'La muerte de Irene Márquez'",
+   "fuente": "elDiario.es Cultura",
+   "url": "https://www.eldiario.es/cultura/comics/irene-marquez-dibujante-obsesiono-escribio-muerte-irene-marquez_1_13758637.html",
+   "fecha": "2026-12-27",
+   "categoria": "Premios",
+   "resumen": "La autora valdepeñera publica en El Jueves y ha conseguido algo muy difícil: ganar el Premio Nacional de Cómic con un obra de humor al límite ¿Qué me leo? - Los mejores cómics de 2026 Desde hace al menos dos…"
+  },
+  {
+   "titulo": "Repion: \"Si a Leiva no le dices que sonría en un photocall, a nosotras tampoco\"",
+   "fuente": "elDiario.es Cultura",
+   "url": "https://www.eldiario.es/cultura/musica/repion-si-leiva-no-le-dices-sonria-photocall_1_13757685.html",
+   "fecha": "2026-12-27",
+   "categoria": "Libros de música",
+   "resumen": "El grupo formado por las hermanas Teresa y Marina Iñesta se han convertido en uno de las bandas más codiciadas del momento. \"Somos músicos, no modelos\", defiende Por qué nos dan vergüenza ajena nuestros villancicos La…"
+  },
+  {
+   "titulo": "Las 27 novelas más esperadas de 2027: las novedades de Murakami, Dicker, Lemaitre, O'Farrell, De Vigan y una inédita de Arcos",
+   "fuente": "Vozpopuli",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbDN1X0xXMTZJZ2xvRFFIZWk4cFFlT2V2OEJMWDRXejNRSHRqRDFjRVlkajRTNGdGaWJiUkdMWnB0MkJsMHBTWmtBcDhXNFhDa2ZRMGNyWEVVLTdsM1ZudFBHbHVzWERqR3d6bV9vNWs1S1ZXQUk4M2VJT3RIbDU5czg4WmhaRlpGN0REWXc4Q2VKZEk1NHNSN3J6TFlhTHRwWkpwVkl6NTVPa3JUOU5jTEl1anFpaDExR1p4cFJmU19VQkhaOVQ1OWFFOXZJRzhRMG80UEVWaWYwcnR2bGwtVWJIcVBLV1lJejlpbk9xM3VaS2pqYW1ubnR30gH_AUFVX3lxTE5vS3BXU0tIYVBqUEw5UlFxalVOcUg1LWwzUDFoV05VWlpza2k4SGY3QXZLOHBLQWVEbTZLU3pTcllycmZna01LMC05Q3pscC1USGpiV3JvSng1SVhXb2doRExMeGhZb3pmMVoxdVlOUDZ2ckdlOWQzYlJEbnBlZ3U5SWc3Yy04US01c0pZQzJOWC1qc1d1ZDlLRHctelV6eXN2aXhRSkVMUF9TT3c1TlF0b0dNY0dCLUFEZnNhcUdTQmIxR0ZUVUlmYzJNdWpkUHljRTJ1akswTWVJeXFBaG85MHM3eWV5ZmZHS21vQ2x5OEE3UzJndTg1X1p6UlM2bw?oc=5",
+   "fecha": "2026-12-27",
+   "categoria": "Novedades editoriales",
+   "resumen": ""
+  },
+  {
+   "titulo": "Novedades literarias del 2027: Woody Allen, Maggie O'Farrell, Han Kang, Javier Cercas, Luis Mateo Díez o David Trueba",
+   "fuente": "La Voz de Galicia",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNlhqcTNQVHE3Q3JzRHY1QndQS3ZQZkRnbG9fV2l5X0tzQTNfemJfZ2Z2QnJRSUFhX0RUMW15Y0dzOWpfSnp5VWtsWWtGcTQtS3Zxbm8zQkp0X3JxN1BIZ3dybHZZbHcySk1yQ3g0dG1mR0Y3NE9DTkNZak1kaWNQd3M2Z09xc244Q1JKMG1oTUZQNURxMHFoMWFuVmhzTzctTFVSOVdIMzJDOHhjN3c0a0x5MXVnYVkzOGs5MnYwNmJoNzMzdGxUSktVdjBkV1hVcWl1aU92ZUpJTzFQREJvSnBOTG9RVHhwbFV3WllRbWhqQ18wdkZ4MkwtTVFsdzZXZGNGX0cySkJPUElNR2lpWHktd1Y?oc=5",
+   "fecha": "2026-12-27",
+   "categoria": "Novedades editoriales",
+   "resumen": ""
+  },
+  {
+   "titulo": "Malena Gracia tras 'Supervivientes': su vuelta a la música, sus problemas de salud y las memorias que prepara",
+   "fuente": "Cotilleo",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS0lqMHEta0poVDctRWVBOEFHWGg0bEJEbVlkMjVjd3h5VWtDM1RVOWROUzJ0R3hJemd4Vi1RZ2ZoS3FuS0tzOWJnd1ZsN0YzTmhBSEQxS3dZRmNFbnQycEdyMmdWY2o3WXhXWEdoR2d1ck9kVlFFUDh4eU9qQk1mczZZWGF4QQ?oc=5",
+   "fecha": "2026-12-27",
+   "categoria": "Libros de música",
+   "resumen": ""
+  },
   {
    "titulo": "27 de diciembre de 1936: Mola se hace eco de lo que pasa en Madrid",
    "fuente": "Zenda",
@@ -69,30 +269,6 @@
    "fecha": "2026-12-27",
    "categoria": "Noticias",
    "resumen": "La primera de aquellas tres capitulaciones fue cuando la Universal la llevó a un proceso que la actriz perdió. Todavía es ahora, casi setenta años después, cuando aquel litigio consta en los anales. De cara a los…"
-  },
-  {
-   "titulo": "Cromos de pintores (IV): Murillo",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/cromos-de-pintores-iv-murillo/",
-   "fecha": "2026-12-26",
-   "categoria": "Noticias",
-   "resumen": "La entrada Cromos de pintores (IV): Murillo aparece primero en Zenda ."
-  },
-  {
-   "titulo": "Virgilio nos cuenta su vida",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/virgilio-nos-cuenta-su-vida/",
-   "fecha": "2026-12-26",
-   "categoria": "Noticias",
-   "resumen": "Leyendo a Virgilio, la palabra deslumbramiento —tan sobada, por otra parte— se queda corta. La sensibilidad, la elegancia, la profundidad, la trascendencia que imprime a sus escritos —que llamaremos poemas, a falta de…"
-  },
-  {
-   "titulo": "Cuando George Orwell fue librero y perdió la ilusión por vender libros",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/cuando-george-orwell-fue-librero-y-perdio-la-ilusion-por-vender-libros/",
-   "fecha": "2026-12-26",
-   "categoria": "Noticias",
-   "resumen": "“Nuestra tienda tenía un fondo excepcionalmente interesante y, sin embargo, dudo que siquiera un diez por ciento de nuestros clientes supiera distinguir un buen libro de uno malo”, escribe Orwell en Recuerdos de una…"
   },
   {
    "titulo": "El nuevo canon del Reina Sofía: 40 obras para los 40 años del museo",
@@ -159,14 +335,6 @@
    "resumen": ""
   },
   {
-   "titulo": "La quinta victima naturaleza del libro",
-   "fuente": "Librotea (elDiario.es)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Yc0tNMU52R3pxTldueGRQYXZIUndGUmd0SWNFTzdBQ3VQOVlEVXVFTG1TNkJzT1RST3JMdFFoQnhKRHdkUncwN2N0Z2RPcHFfV0FVbHctOVg3YVhITjFQUFdvWDhkV2Rrd0hEc1lLenhQYXVCUUIyQnkzZWRicGs?oc=5",
-   "fecha": "2026-12-26",
-   "categoria": "Noticias",
-   "resumen": ""
-  },
-  {
    "titulo": "Cuentos infantiles de animales para niños de 6 a 10 años",
    "fuente": "Librotea (elDiario.es)",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa2kzellLRXB6d1lONEFvZG5zSndTVlpYSHhkMjJDNjBsczIzaFBzcEUtLUlVc2dSRWRsMjIwRUV0aVVqNXhwdTdSRmlSOXpfWlNvMUczRGUyWVBsWnFUS1U0Sjg1YjRKaUNpWFBsSUN0US1BeW5GTWM1RV94bEpnN2o4bi1UMkJOR05KaENmaVFmRDZzdWJB?oc=5",
@@ -193,7 +361,7 @@
   {
    "titulo": "Coque Malla y Macarena Cobo cuentan su historia de amor en el libro \"Un sitio donde ser salvajes\"",
    "fuente": "Todoliteratura",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcmo5Mm1xSnhTYlFqV3dJaUVMbGNic3M2YjRVcnFRQkxsNFdFeHNxOXNDQWRyR0dwRThVVC1leU5WYVFMX1JmT280bjBUV2xQS2JBZFBSY2Nsa1p2TS01X0tMLTBfdHBtdloydnJZY193bUtXNVNtU3R5SzdVRmpaZllRenYyZmhBV3ZVQkhyQ21iQ0FlUnpDREdKQThIMkE2TkZUNTQ2VS1NTk9EeUJNSThhYlJsVjhuSkoxbC1kbk9QR0NEeVdrNmRCQ1pJR0RpVU9oLXc1TC1KczE3ckpFVjdmNmYyUmNMWGF3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tLUVNUzlhejlmSGtSbzFJMVlhY0JPd0tzLW9wTUU2bTRkLWtnZlhPTEE4MGUyWTBtYmV4R3NrRzBCSm9vNF9NRHE1eXVidU15MjRuTnVlbw?oc=5",
    "fecha": "2026-12-26",
    "categoria": "Noticias",
    "resumen": ""
@@ -279,9 +447,9 @@
    "resumen": ""
   },
   {
-   "titulo": "El contrabando de posguerra en la raya sayaguesa protagoniza la nueva novela de Óscar Figueruelo",
-   "fuente": "La Opinión de Zamora",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTW9hYWRVV0xVZjRfTWRYb1FyVTZnd3AtekxxcTB2RU1Wd2xWb1p2MmpzZXV5Nk9ScEV6aWdQUnkzcE1STlMzVUxqUFhjRTMyNW5RbDBFU3p4V0xudnN4SDZZRi03QXNBQ3lKV1kya0hDRUNwNmZmbGpnV0F0NzhrV08yTmpzY3pwZlZKakNkaV9PRm54dlhEalhKenZZLURfLTBneWk2SWlaRVd0XzFpM3Rydm7SAboBQVVfeXFMT28ycmN3Zk4xSno1X0JHSXFwZDFNUlBSOHdkZHVjbDdOcnZXTi1DRmJPcVloaGR0eGptbFlRdzVBeXIxTGNRUEhPcndrNVZfcmZTMlFSWERJcjZjT3ZrZXl3TmpjWVFnalRyQXdyelVZeUExOEo1M2NWTmp3cjNNNlVGXzgzd0FMZkFzY0NRRHdoVTNhdUZZZVJZT09pblVLRDhzSXVGZFdHOUk4MkYtdXNQSUFuYUQwcV93?oc=5",
+   "titulo": "Óscar Figueruelo rescata el contrabando de posguerra en Sayago en su nueva novela ‘Estraperlo’",
+   "fuente": "Zamora News",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWmtfWGhsalotYmZUUkdoSHhlWUYtTEdFc3N0cFFHNTlkUkhZME9idTcxMDhqNXpDa09UQjlyYzVpQ0l6V3pFc3JqSDV6ME5mTUFFTFpsTG5UNUE2UjRVVkVIZlNsWDZwNHR0elU1ZlY1cFNoTzhMdk9vV0JyU25LSzlQZ3NyY2JISFZqbWs5N1pQY25IdTRrbklIa0R4bnhWcXFJUlh2VmxKRzd4eE9vVGRZekdSa2RlcFExcmFhdW5pYjFrSTFCaFU3NnBDdlVienlxWW9GNmE0alZxb1UxbkNsZjJLalo00gHuAUFVX3lxTFBMSlIzTjhfd3hUeHoyN1ZqcHFub1MwcDlLZE1oTEExWTUwNmo3dXpxWXhLUlJyeXNteXBHWElUb1hUa01aMG10dlB3UzFsbXN2WEdiRU5TdXl3cUlUSHM3RmE0bWlJSjluMEtrVlNJREN5NmV6ZkJBMnd4Y3kyN3RkUXhyam9UX3puOU1zc3JfWDM2RHk1eTVrYnotN1JnUVk3b3YzRjFGdXZSZzdUOVBQWGZMX1AycFJVMHU0ZUJlZ1doSEFyZDJTQmwwangyQ283bWhCaXZJeFM2TmNwNWhXZmZXUWlBcUdPY3ZyLWc?oc=5",
    "fecha": "2026-12-26",
    "categoria": "Novedades editoriales",
    "resumen": ""
@@ -316,6 +484,46 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kRHRUOUg2U3piMjJlWUxLUDB4ZXNocG5lSk5vSGI5bWRybUJYdE5WSzhNZDAyRWg0MmNpek5peUIwNEtQSVBxaWVaQjM2bG4zQmdHb1pGSHkzWGw4Um5lb3pTb0hXX0V3N0FPd0hITTdITEk?oc=5",
    "fecha": "2026-12-26",
    "categoria": "Libros de música",
+   "resumen": ""
+  },
+  {
+   "titulo": "Cromos de pintores (IV): Murillo",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/cromos-de-pintores-iv-murillo/",
+   "fecha": "2026-12-26",
+   "categoria": "Noticias",
+   "resumen": "La entrada Cromos de pintores (IV): Murillo aparece primero en Zenda ."
+  },
+  {
+   "titulo": "Virgilio nos cuenta su vida",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/virgilio-nos-cuenta-su-vida/",
+   "fecha": "2026-12-26",
+   "categoria": "Noticias",
+   "resumen": "Leyendo a Virgilio, la palabra deslumbramiento —tan sobada, por otra parte— se queda corta. La sensibilidad, la elegancia, la profundidad, la trascendencia que imprime a sus escritos —que llamaremos poemas, a falta de…"
+  },
+  {
+   "titulo": "Cuando George Orwell fue librero y perdió la ilusión por vender libros",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/cuando-george-orwell-fue-librero-y-perdio-la-ilusion-por-vender-libros/",
+   "fecha": "2026-12-26",
+   "categoria": "Noticias",
+   "resumen": "“Nuestra tienda tenía un fondo excepcionalmente interesante y, sin embargo, dudo que siquiera un diez por ciento de nuestros clientes supiera distinguir un buen libro de uno malo”, escribe Orwell en Recuerdos de una…"
+  },
+  {
+   "titulo": "La quinta victima naturaleza del libro",
+   "fuente": "Librotea (elDiario.es)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Yc0tNMU52R3pxTldueGRQYXZIUndGUmd0SWNFTzdBQ3VQOVlEVXVFTG1TNkJzT1RST3JMdFFoQnhKRHdkUncwN2N0Z2RPcHFfV0FVbHctOVg3YVhITjFQUFdvWDhkV2Rrd0hEc1lLenhQYXVCUUIyQnkzZWRicGs?oc=5",
+   "fecha": "2026-12-26",
+   "categoria": "Noticias",
+   "resumen": ""
+  },
+  {
+   "titulo": "El contrabando de posguerra en la raya sayaguesa protagoniza la nueva novela de Óscar Figueruelo",
+   "fuente": "La Opinión de Zamora",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTW9hYWRVV0xVZjRfTWRYb1FyVTZnd3AtekxxcTB2RU1Wd2xWb1p2MmpzZXV5Nk9ScEV6aWdQUnkzcE1STlMzVUxqUFhjRTMyNW5RbDBFU3p4V0xudnN4SDZZRi03QXNBQ3lKV1kya0hDRUNwNmZmbGpnV0F0NzhrV08yTmpzY3pwZlZKakNkaV9PRm54dlhEalhKenZZLURfLTBneWk2SWlaRVd0XzFpM3Rydm7SAboBQVVfeXFMT28ycmN3Zk4xSno1X0JHSXFwZDFNUlBSOHdkZHVjbDdOcnZXTi1DRmJPcVloaGR0eGptbFlRdzVBeXIxTGNRUEhPcndrNVZfcmZTMlFSWERJcjZjT3ZrZXl3TmpjWVFnalRyQXdyelVZeUExOEo1M2NWTmp3cjNNNlVGXzgzd0FMZkFzY0NRRHdoVTNhdUZZZVJZT09pblVLRDhzSXVGZFdHOUk4MkYtdXNQSUFuYUQwcV93?oc=5",
+   "fecha": "2026-12-26",
+   "categoria": "Novedades editoriales",
    "resumen": ""
   },
   {
@@ -375,14 +583,6 @@
    "resumen": "El artista reúne en la Sala Alcalá 31 de Madrid dos décadas de su pintura. En ella, las referencias culturales y las experiencias biográficas confluyen en un mismo propósito: preservar los momentos de dicha"
   },
   {
-   "titulo": "‘¡Chéjov, Chéjov!’: Unas lonchas de jamón de oso, cortadas por Javier Bardem",
-   "fuente": "Babelia (El País)",
-   "url": "https://elpais.com/babelia/2026-12-25/chejov-chejov-unas-lonchas-de-jamon-de-oso-cortadas-por-javier-bardem.html",
-   "fecha": "2026-12-25",
-   "categoria": "Noticias",
-   "resumen": "Un hilo de plata enhebra alguna de las interpretaciones cinematográficas más celebradas del actor madrileño con dos de los papeles que desempeña en esta divertida función, dirigida por Juan Carlos Corazza"
-  },
-  {
    "titulo": "Salió del armario y perdió la custodia de su hijo, la novela con la que Constance Debré se deshizo de sus privilegios",
    "fuente": "Ahora Qué Leo (laSexta)",
    "url": "https://www.lasexta.com/ahoraqueleo/libros/salio-armario-perdio-custodia-hijo-novela-que-constance-debre-deshizo-sus-privilegios_202612256b2e607be379b114e4e43b69.html",
@@ -399,17 +599,9 @@
    "resumen": ""
   },
   {
-   "titulo": "Desarrollo personal y autorrealización",
-   "fuente": "Librotea (elDiario.es)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52TWFJTWFkTDhpTk94UnVoalU4Z20yQzgyMmpscWVGT24zcnFNSDJ0LWlNTTFyTmR4VFY1NXN3RUxWdmNIU2VBNjYxalFUaW5BV194SXREak52NWdKQnUwQTFSWkdha1R0R1owOWhCZ2M4akxLRGM4bGlpblZJbnc?oc=5",
-   "fecha": "2026-12-25",
-   "categoria": "Noticias",
-   "resumen": ""
-  },
-  {
-   "titulo": "Rosana de Aza rescata a las mujeres de Kioto",
+   "titulo": "Héroes de ceniza: la fantasía épica de Múñez",
    "fuente": "Todoliteratura",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2tueHNSOUxuaTFCa3pQSnEyZXR5UmJyaWVrb1dKYjhBVi1VbDQ1UEhSTzlMYUVpeDcwMkVqbWFmMm1TQkh2VU1laFJnT0pJbTFCUlF4S1dBWF9GT0RjeUlwQ0szZmtiSXpHT2I3aERZVENpaWRqbjVjX2syOTlOc1UtSXdfSVpHSU11alFwYjNBakZkd0FmSXUtSHJucHVUcG9malBuU21FYnpKYXp4dkY1ZUtIbUVjR2NuVy1jRV8yM09LUnhJTVhn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeWwyY2p6YUQwMGl0TkpmRS1LLU9ldTM4c2h2aW9CRjhkRTc3NUpZSXNrVExVM3l2RVJwYWdUeC1XMnkyT2xCNXZHM250a0VXNWVTVDJOck5Yek9SSlRZY1k5aWFyOUREeE1zRVhBSUk4WlpUYnFQZjdDYm9lOWtiQWpxSnFqX09lUXdzWmhicjN5bjNZaEZ4dkxPOEg3OEJKUzZDYnNENVRWUWFfVktuVzdOenVwVkRWQk45VC1B?oc=5",
    "fecha": "2026-12-25",
    "categoria": "Noticias",
    "resumen": ""
@@ -469,6 +661,30 @@
    "fecha": "2026-12-25",
    "categoria": "Noticias",
    "resumen": "Jenny Erpenbeck lleva a esta novela la inestabilidad de aquello que los seres humanos consideran propio, desde una casa hasta la pertenencia a un país"
+  },
+  {
+   "titulo": "‘¡Chéjov, Chéjov!’: Unas lonchas de jamón de oso, cortadas por Javier Bardem",
+   "fuente": "Babelia (El País)",
+   "url": "https://elpais.com/babelia/2026-12-25/chejov-chejov-unas-lonchas-de-jamon-de-oso-cortadas-por-javier-bardem.html",
+   "fecha": "2026-12-25",
+   "categoria": "Noticias",
+   "resumen": "Un hilo de plata enhebra alguna de las interpretaciones cinematográficas más celebradas del actor madrileño con dos de los papeles que desempeña en esta divertida función, dirigida por Juan Carlos Corazza"
+  },
+  {
+   "titulo": "Desarrollo personal y autorrealización",
+   "fuente": "Librotea (elDiario.es)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52TWFJTWFkTDhpTk94UnVoalU4Z20yQzgyMmpscWVGT24zcnFNSDJ0LWlNTTFyTmR4VFY1NXN3RUxWdmNIU2VBNjYxalFUaW5BV194SXREak52NWdKQnUwQTFSWkdha1R0R1owOWhCZ2M4akxLRGM4bGlpblZJbnc?oc=5",
+   "fecha": "2026-12-25",
+   "categoria": "Noticias",
+   "resumen": ""
+  },
+  {
+   "titulo": "Rosana de Aza rescata a las mujeres de Kioto",
+   "fuente": "Todoliteratura",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2tueHNSOUxuaTFCa3pQSnEyZXR5UmJyaWVrb1dKYjhBVi1VbDQ1UEhSTzlMYUVpeDcwMkVqbWFmMm1TQkh2VU1laFJnT0pJbTFCUlF4S1dBWF9GT0RjeUlwQ0szZmtiSXpHT2I3aERZVENpaWRqbjVjX2syOTlOc1UtSXdfSVpHSU11alFwYjNBakZkd0FmSXUtSHJucHVUcG9malBuU21FYnpKYXp4dkY1ZUtIbUVjR2NuVy1jRV8yM09LUnhJTVhn?oc=5",
+   "fecha": "2026-12-25",
+   "categoria": "Noticias",
+   "resumen": ""
   },
   {
    "titulo": "26 de diciembre de 1936: La dimisión de Carrillo",
@@ -607,6 +823,14 @@
    "resumen": ""
   },
   {
+   "titulo": "Cuentos del abuelo",
+   "fuente": "Librotea (elDiario.es)",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hanEwc1Z4YVhpbmQtc3A0QTBFNXdiMTY5TS1wMnFJaUVZM1JFTnNDSXMxUmkyYmZvRG9LRGRseVFlX3hTRlFBQmw5UkI1X3lONW5yZkxTYTBfZ013cnc3YTRIRTNzaUE?oc=5",
+   "fecha": "2026-12-24",
+   "categoria": "Noticias",
+   "resumen": ""
+  },
+  {
    "titulo": "Yanina Audisio: poesía, creación y escritura",
    "fuente": "Todoliteratura",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM0k3MzJ2VlplS1ZCSEFUYmg1RVJuMlpCZ2xWWnZVOVFJU2NSUlF0bV9rbmJFaHY0SWtVbDd3a242dW0tZTZndFBucTF3Q1h3MFNDTXlDbXBlZlMzV1RpaTh1QmhwUkdROWpDcHlfVmRsOXhJOVBLcURROTB6N3lvVlhuMlBfLVBJWU5wU2JvckgzQWRNcnNoMTlTSzlIR1BpdGk2aHJPekhVeVVSbGd4V2dObTczYjdsYlBmVFZHQzc1ZlpEcjFIWnVUaXRsNDFP?oc=5",
@@ -687,6 +911,14 @@
    "resumen": ""
   },
   {
+   "titulo": "De los tebeos de Bruguera a un crimen en la Barcelona de los años cincuenta: la nueva novela de Victoria González Torralba",
+   "fuente": "El Placer de la Lectura",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQY25KSHdhQVZYRXQ4TVpNX0x6QjctTHNleE9NeGdYOFQ3X0t2Rk85NVZ3bVBER3VCRktMQ2JBSGMtbjhMcGVBNHZJR2w2b2lFZWJQQmF1TGkzVno3LUlXQWktU2ZURnk0engwTlAwZm84Z0VnLUVZTHh6OVJVVm5fbkhjU2dWeTlTeUF4TmpYMUsyM0ZPZzFFT2czcEJ6T0dlQXZNNHdBYjZpcEVUVnpiZ3pDSTdVd3pqMVpTd3BLLWctOVRoczFqbGFHRDM4ZmRQQmIxTkQ1LVJRQm4yaGhnX2tMMTc5YzlDeC1GYkllaDdaMF9UbXViOGVn?oc=5",
+   "fecha": "2026-12-24",
+   "categoria": "Novedades editoriales",
+   "resumen": ""
+  },
+  {
    "titulo": "«La mitad del cielo: Mujeres del 27», el nuevo libro de teatro de Pedro Güido",
    "fuente": "Info Linares",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FUUtFQnUydE51aUs4Q251Q1dIWUxQUC11MWlqWTJkSjRwSlRsWU5LNkNUNkJrT1FBSFphUS1JeEJHbHgxYjhNalhfVTV1RTVtYmVLWGNkUGdiQVlDT004LV9HWXpWWVIzV0RNazhXVUR3eXZFN1Foc0R4SFZmYXM?oc=5",
@@ -708,22 +940,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CU1dmQWxZcURYYUg2Uko3ZlR5N19uRHNqb1o3MVllZUdXVmJDc1ZEcFdKUzQxQjBwMnczTTRfZTFwS0lfanc5QjU2Vi1rQUY4Nm01eDFSUG1WWjBEMVFJOTduWUc0UQ?oc=5",
    "fecha": "2026-12-24",
    "categoria": "Noticias",
-   "resumen": ""
-  },
-  {
-   "titulo": "Cuentos del abuelo",
-   "fuente": "Librotea (elDiario.es)",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hanEwc1Z4YVhpbmQtc3A0QTBFNXdiMTY5TS1wMnFJaUVZM1JFTnNDSXMxUmkyYmZvRG9LRGRseVFlX3hTRlFBQmw5UkI1X3lONW5yZkxTYTBfZ013cnc3YTRIRTNzaUE?oc=5",
-   "fecha": "2026-12-24",
-   "categoria": "Noticias",
-   "resumen": ""
-  },
-  {
-   "titulo": "De los tebeos de Bruguera a un crimen en la Barcelona de los años cincuenta: la nueva novela de Victoria González Torralba",
-   "fuente": "El Placer de la Lectura",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQY25KSHdhQVZYRXQ4TVpNX0x6QjctTHNleE9NeGdYOFQ3X0t2Rk85NVZ3bVBER3VCRktMQ2JBSGMtbjhMcGVBNHZJR2w2b2lFZWJQQmF1TGkzVno3LUlXQWktU2ZURnk0engwTlAwZm84Z0VnLUVZTHh6OVJVVm5fbkhjU2dWeTlTeUF4TmpYMUsyM0ZPZzFFT2czcEJ6T0dlQXZNNHdBYjZpcEVUVnpiZ3pDSTdVd3pqMVpTd3BLLWctOVRoczFqbGFHRDM4ZmRQQmIxTkQ1LVJRQm4yaGhnX2tMMTc5YzlDeC1GYkllaDdaMF9UbXViOGVn?oc=5",
-   "fecha": "2026-12-24",
-   "categoria": "Novedades editoriales",
    "resumen": ""
   },
   {
@@ -879,14 +1095,6 @@
    "resumen": "El actor, director y productor ha fallecido a los 96 años tras una versátil carrera jalonada por éxitos de público, elogios de la crítica y polémicas políticas Muere Clint Eastwood, leyenda del cine, a los 96 años Cinco…"
   },
   {
-   "titulo": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
-   "fuente": "elDiario.es Cultura",
-   "url": "https://www.eldiario.es/cultura/clint-eastwood-leyenda-cine-fallece-96-anos-edad_1_13754983.html",
-   "fecha": "2026-12-23",
-   "categoria": "Premios",
-   "resumen": "\"Como actor, director, productor y compositor, Eastwood fue una figura destacada y singular en la industria del entretenimiento\", ha afirmado su portavoz, Susie Arons, al comunicar su fallecimiento Obituario - Clint…"
-  },
-  {
    "titulo": "Incautada en Londres una figura de Pazuzu, el demonio que aparece en 'El exorcista'",
    "fuente": "La Vanguardia Cultura",
    "url": "https://www.lavanguardia.com/cultura/20261223/11716009/incautada-londres-figura-pazuzu-demonio-aparece-exorcista.html",
@@ -901,14 +1109,6 @@
    "fecha": "2026-12-23",
    "categoria": "Noticias",
    "resumen": "Los impulsores de la librería en el barrio del East Village de Manhattan celebran la recepción entusiasta por parte de los lectores y aspiran a crear un punto de encuentro"
-  },
-  {
-   "titulo": "Cinco libros para regalar esta Navidad",
-   "fuente": "La Vanguardia Cultura",
-   "url": "https://www.lavanguardia.com/cultura/culturas/20261223/11711333/cinco-libros-regalar-navidad.html",
-   "fecha": "2026-12-23",
-   "categoria": "Noticias",
-   "resumen": "Cinco títulos imprescindibles de Libros de Vanguardia, de Rosalía y León XIV al arte, la salud y la adaptación humana"
   },
   {
    "titulo": "Todos los libros nuevos que querremos leer en 2027",
@@ -927,17 +1127,17 @@
    "resumen": ""
   },
   {
-   "titulo": "Libros para regalar: del Premio Planeta a los clásicos, pasando por las historias para los más pequeños",
-   "fuente": "Ideal",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNkhRS1FYQTRBalkxRW1JUzRreWNuYWd5SFhEcGg5bUlHM0pzSjlXUFlTZXZoX3EzdllqTzNFQ0pPdG9oWHZNMXRMRlRTeUlfMHJaUWZmU3dSUUlpelNXY1QxTE15bGY0WTF3TWJXUnpiTDBONEtYa1ltbUotQVJicVpSTTJMUXFaTlg1YXNES3kzUTFraWJrU3hzcUpoVmlIdGpuMk5pYzgwT0dRR3VZeC14NERhSFXSAbwBQVVfeXFMUG95VEFTdXltd2ZubzFFU3hqczdoOVd1N1haZHg4dE5OdkVvLWNCUmZTeEl3LTlaYkxjNGVZYi03Sjd1dXBraXZjRzlaRXJLelFxM3VWT1ZUbXhwaDdtcGl0OFpCTHp2ZHBacGZuNGlMNEVRZjk5ZTlqMWQtSm5EQ3YzMGtwUl82VTRUY3FEOUJQY0p0eUlzUFBMLTRUMTF4Z2ZPTFd1SzlUbFNBMHcweC1obWR2dWpvQ0dSb0g?oc=5",
+   "titulo": "La salmantina Mónica Velasco gana el Premio Estandarte de Poesía",
+   "fuente": "SALAMANCArtv AL DÍA",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT1kyU3dmRV9lUmlFVVNadHAwSnZJcVVKU21reTR3LTBfSG5RVVBDMjFzcVRjOGVJa05FeFZIVkFiQkl5UjR3SEhpNGVnVU1BMmlKaXl6cGZKTXQtS1hjQ2ZlMWRqb1p5dFVyLVdzQTBIT0Fra0FfdmF3MkJuTk9xU0xtUTFYa1YybTlZZ2xBUmwtbHJVVllodmF4dU51SnFaRWJiVXcxNU1uY19DNWNocTRacmNmYU1WMWxj?oc=5",
    "fecha": "2026-12-23",
    "categoria": "Premios",
    "resumen": ""
   },
   {
-   "titulo": "El Parlamento de Andalucía estrenará un premio literario con motivo del centenario de la Generación del 27",
-   "fuente": "El Correo de Andalucía",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdkdCeHYwRVkwYzNFVjQtV2lNbkoydllGZ3k5STQxQ3ozU3BJSTZTVGY3cU14Uk5GU3A1ZmdTUTBvNGIwVGZpUzNmamc3YlZiTGFXWkxIQ2hFcnh6YmZuMlJCM1pSTHhTRkRzRUVQMHRURDFISkdmUWRtWHpsdnpkMTg0THFBQUNFaUZ2YzZpZ09kdFZNSVFQT3RJM0RVZUJVQXI0di1uT1hqdFFQZklr0gG0AUFVX3lxTE56bVc3aGRXb25qV3FtZUszRWplSFpxZ1ZlRVlDS3g4UlpiSHQ4QU5EWXdSNmJNZXR0Q0JBNFcyeV9sVWZ6eUpTZExtZGFKbG41N19FTW1LWUdaWG5MNlZ2bEhjb2QxQU1mMF9TOHRsY1hXMWF5bmtxRGV4ZzFOamxqUTdDYWpkYXN6N2dlZWoxR2Vzc01uY0dYSEhzVDd2OGhmYnkzT2MyX21KcUpnTlh6RzAwRg?oc=5",
+   "titulo": "El Parlamento creará un premio literario para conmemorar el centenario de la Generación del 27",
+   "fuente": "Diario de Sevilla",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONE1qaHJBYkkybmFkSXZKMVNMRTQydWpfQVJsNVZqaFMwMFRNYy1ObmFiNXpld0w5eXN3SnVkMm5lSzctcUhucHRPcUl4eDdkMzVTdFN4STdONG9FcVFfemZ4YjBjZHg1enphcW1Ba1QzMlZtdlMtbFJCdDNiVGlmcVF1OFl3U0lsSVcyRW1FYWFNQzQ4V0tqcEMwRm96ajVDNDJUcm9abw?oc=5",
    "fecha": "2026-12-23",
    "categoria": "Premios",
    "resumen": ""
@@ -951,212 +1151,20 @@
    "resumen": ""
   },
   {
-   "titulo": "‘Pinacoteca soñada’: cuadros que recrean emociones, la emoción de recrearse en ellos",
-   "fuente": "Babelia (El País)",
-   "url": "https://elpais.com/babelia/2026-12-23/pinacoteca-sonada-cuadros-que-recrean-emociones-la-emocion-de-recrearse-ante-ellos.html",
-   "fecha": "2026-12-23",
-   "categoria": "Noticias",
-   "resumen": "A través de más de 150 encuentros con obras de arte, el catedrático de Estética Rafael Argullol da una clase magistral sobre la relación de las temáticas entre sí y con la literatura, la filosofía o la historia"
-  },
-  {
-   "titulo": "La noche vieja",
-   "fuente": "Babelia (El País)",
-   "url": "https://elpais.com/babelia/2026-12-23/la-noche-vieja.html",
-   "fecha": "2026-12-23",
-   "categoria": "Noticias",
-   "resumen": "La Nochebuena circula por nuestros diccionarios desde 1611. Pero la pagana Nochevieja no aparece hasta 1956"
-  },
-  {
-   "titulo": "24 de diciembre de 1936: El quintacolumnista y los poetas",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/24-de-diciembre-de-1936-el-quintacolumnista-y-los-poetas/",
-   "fecha": "2026-12-23",
-   "categoria": "Noticias",
-   "resumen": "Para conmemorar el 90º aniversario de la Guerra Civil, José Ángel Mañas recrea en Zenda, día por día en esta sección, lo que aconteció en 1936, quizá el año más trascendental de toda la historia reciente de España. La…"
-  },
-  {
-   "titulo": "5 poemas de “Derribos de mi vida”, de Álvaro Salvador",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/5-poemas-de-derribos-de-mi-vida-de-alvaro-salvador/",
-   "fecha": "2026-12-23",
-   "categoria": "Noticias",
-   "resumen": "Cuando a cierta altura de la vida volvemos la vista atrás y examinamos todo lo que hemos edificado a lo largo y ancho de ella, nuestros logros, metas, sueños, nuestras obras en definitiva, no podemos dejar de recordar…"
-  },
-  {
-   "titulo": "El libro que Hayao Miyazaki quiso llevar al cine y que inspiró el universo de 'El viaje de Chihiro'",
-   "fuente": "Ahora Qué Leo (laSexta)",
-   "url": "https://www.lasexta.com/ahoraqueleo/libros/libro-que-hayao-miyazaki-quiso-llevar-cine-que-inspiro-universo-viaje-chihiro_202612236b2a42cb187d0d4959bd5754.html",
-   "fecha": "2026-12-23",
-   "categoria": "Novedades editoriales",
-   "resumen": "Sachiko KashiwabaIlustraciones: Miho SatakeTraducción: Marta MorrosEditorial: Blackie BooksAño de publicación original: 1975Sachiko Kashiwaba publicó La aldea más allá de la niebla en 1975 y desde entonces se ha…"
-  },
-  {
-   "titulo": "El valle de los cuentos 1 - ¡No seas bobo, señor Lobo!",
-   "fuente": "Librotea (elDiario.es)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVnRnaGpTZTcyM25vSUtLTVc1LTFQLTlBYXpuS3N3by1yeDdxOE82eS0wOUxiZU1ZUmUxXzJwbkZPeEVnR3R1V0Q1OFgtLS1hX3g5akdFTFRTTVZzRHdlT0hWVWVieUo2bDdQaFplR3pSUWh2WEZsM2NiV1VwV2VOX2stUnYxNjNQY1hzUS13?oc=5",
-   "fecha": "2026-12-23",
-   "categoria": "Noticias",
-   "resumen": ""
-  },
-  {
-   "titulo": "Lecturas musicales: «Alice Cooper: sangre, serpientes y guillotinas» de Marc Gras (2011)",
-   "fuente": "Stairway to Rock",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRUxWcU5iTXlJaWk2YWIwS3FRNFNraTVOTTdSZm04bGR2bWxCTTAzTXM0OVcycWRvZHdLWVRyU2pmQkNSY1JWam5xU09mTzVyZkFZY0ttdU1Pb1dmTVpSUmd4UENUR0M3R3ZlM3NqVTVkYUw4TjFVaXZiUDJESXZxYXVqTHVGSElCVENlUQ?oc=5",
-   "fecha": "2026-12-23",
-   "categoria": "Libros de música",
-   "resumen": ""
-  },
-  {
-   "titulo": "Talaba Nimrod publica un libro ilustrado sobre medio siglo de rock en Kézdivásárhely",
-   "fuente": "Foro3D",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxNktvajltNmd1RkR3cm4yZUhDN0hlWWxnOV9xczFJMHNpb3dWQlBOUlQ1MFJLcmxrOGtidzNSQldvTUpfTC1LbzY0VVc0V3ZsN01tQmNCQjNZcUg2Yk1HckhtWHZDQWwxOWdHZ3NycUU1eWVsNmNKOWpqWmpTLWZTa1NkZ0kyOC1WTTR3ZnRFemJ1QWN3Q3pxR0oya3VJandNdGE4ODYxU3dQ?oc=5",
-   "fecha": "2026-12-23",
-   "categoria": "Libros de música",
-   "resumen": ""
-  },
-  {
-   "titulo": "Bye, Clint",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/bye-clint-eastwood-adios-al-ultimo-clasico-del-cine/",
-   "fecha": "2026-12-23",
-   "categoria": "Noticias",
-   "resumen": "Esta mañana seguía nevando, la estela de los pasos en la nieve de la acera había desaparecido y, aún de noche, me he sentado a redactar esta circunvolución apresurada sobre la trascendencia de Clint Eastwood, que es…"
-  },
-  {
-   "titulo": "Letizia, de Rubén Amón",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/letizia-de-ruben-amon/",
-   "fecha": "2026-12-23",
-   "categoria": "Novedades editoriales",
-   "resumen": "Este miércoles, 23 de diciembre, se publica este ensayo que indaga en la trayectoria de la reina Letizia y en su influencia sobre la monarquía española. Una aproximación a la transformación recíproca entre la mujer y la…"
-  },
-  {
-   "titulo": "Enric Granados: Coda para un viajero",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/enric-granados-coda-para-un-viajero/",
-   "fecha": "2026-12-23",
-   "categoria": "Noticias",
-   "resumen": "¿Cómo que murió “en mar”?, se pregunta uno al observar la placa. Saber que el compositor pereció ahogado junto a su esposa en el canal de la Mancha, en plena Primera Guerra Mundial, añade una dimensión trágica a su…"
-  },
-  {
-   "titulo": "Muere un poeta del lunfardo, Enrique Santos Discépolo",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/muere-un-poeta-del-lunfardo-enrique-santos-discepolo/",
-   "fecha": "2026-12-23",
-   "categoria": "Noticias",
-   "resumen": "De haber sido así, “Esta noche me emborracho”, su tango de 1928 —que curiosamente fue interpretado por primera vez por una mujer, Azucena Maizani, el veintidós de marzo de aquel año en el teatro Maipo de Buenos Aires—,…"
-  },
-  {
-   "titulo": "Zenda recomienda: Ropanegra, de Brian Moore",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/zenda-recomienda-ropanegra-de-brian-moore/",
-   "fecha": "2026-12-23",
-   "categoria": "Premios",
-   "resumen": "La propia editorial apunta, acerca de la obra: “Brian Moore, prestigioso escritor de origen irlandés, católi­co, candidato habitual al Premio Nobel de Literatura y del que Graham Greene dijo que era su escritor vivo…"
-  },
-  {
-   "titulo": "Guerra Mundial Z, de Max Brooks",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/guerra-mundial-z-de-max-brooks/",
-   "fecha": "2026-12-23",
-   "categoria": "Novedades editoriales",
-   "resumen": "Reservoir Books rinde homenaje a los veinte años de la publicación de esta novela lanzando al mercado una edición de lujo —e ilustrada— que cuenta con más de 350 anotaciones y una introducción en la que el autor desvela…"
-  },
-  {
-   "titulo": "Un misterio entre los muros de El Escorial",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/un-misterio-entre-los-muros-de-el-escorial/",
-   "fecha": "2026-12-23",
-   "categoria": "Noticias",
-   "resumen": "La trama empieza contando las aventuras de un hidalgo que es señor de Guijosa, acompañado por su guardaespaldas conocido como Tábano, durante sus correrías con el Tercio Viejo de Lombardía. Este hidalgo es ambicioso,…"
-  },
-  {
-   "titulo": "4 poemas de Carlos Martínez Rivas",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/4-poemas-de-carlos-martinez-rivas/",
-   "fecha": "2026-12-23",
-   "categoria": "Noticias",
-   "resumen": "*** Los perdedores caen en la lona Ser el ganador es una vulgaridad. Yo, personalmente, me sentiría abochornado si me levantaran el brazo ante la multitud en el cuadrilátero bajo una luz de oprobio. ¿Por qué? ¿Porque…"
-  },
-  {
-   "titulo": "La biografía que nos descubre al comerciante amigo de Goya y la otra España del siglo XVIII",
-   "fuente": "Librotea (elDiario.es)",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbGQ2VzEyNlZicWRMVGNvMG1pUC13NkxYTTk3LXZmOEptS0NQVFVPbHJlYUJkM1ZVQnRYZ1hXYVozNDNLb0ZqLWR3NDNjT3lvODFJZmFkQnBTTTR1ZDNvRGVkOUM1Q25RMkJTcVdoVUN6UUl1cFp6NzNWQ24wOHVGTG94VlM0X05wWkJiOFVsN3F0N2VOMGJOYVlMSk41YXNFVlNn?oc=5",
-   "fecha": "2026-12-22",
-   "categoria": "Noticias",
-   "resumen": ""
-  },
-  {
-   "titulo": "Tardeos, cenas familiares y fiestas con glamur",
-   "fuente": "Todoliteratura",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORmloQ1hvWHRRUllWX1dVb2RvN25nVHFWb0xkT1lzZjd4Y1IwNGdUSzVIZVNxZ0JmOFhGMks0dTNnWjNQdzQtVHE0S3pTb2hCM0ZLLUNMek8xUXNpdWg3S3FRMDFCazdWNkpCRWFKRWlLdFYxYnh4Q2g1VHczRVJKYWV4UW1tdw?oc=5",
-   "fecha": "2026-12-22",
-   "categoria": "Noticias",
-   "resumen": ""
-  },
-  {
-   "titulo": "Padre Coloma",
-   "fuente": "Biblioteca Virtual Miguel de Cervantes",
-   "url": "https://blog.cervantesvirtual.com/padre-coloma/",
-   "fecha": "2026-12-22",
-   "categoria": "Noticias",
-   "resumen": "El jesuita y escritor jerezano Luis Coloma Roldán, más conocido como el Padre Coloma, forma parte del elenco literario que conforma lo que la crítica ha tenido"
-  },
-  {
-   "titulo": "Los mejores ensayos científicos de 2026",
+   "titulo": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
    "fuente": "elDiario.es Cultura",
-   "url": "https://www.eldiario.es/cultura/libros/mejores-ensayos-cientificos-2026_1_13752120.html",
-   "fecha": "2026-12-22",
-   "categoria": "Novedades editoriales",
-   "resumen": "Recopilamos diez libros para explorar desde los secretos del cuerpo humano hasta los desafíos medioambientales, pasando por los avances de la genética forense y los misterios del universo Los mejores ensayos políticos…"
+   "url": "https://www.eldiario.es/cultura/clint-eastwood-leyenda-cine-fallece-96-anos-edad_1_13754983.html",
+   "fecha": "2026-12-23",
+   "categoria": "Premios",
+   "resumen": "\"Como actor, director, productor y compositor, Eastwood fue una figura destacada y singular en la industria del entretenimiento\", ha afirmado su portavoz, Susie Arons, al comunicar su fallecimiento Obituario - Clint…"
   },
   {
-   "titulo": "El coleccionista Juan Ybarra dona al MNAC un retrato de Blasco Ibáñez pintado por Torres-García",
+   "titulo": "Cinco libros para regalar esta Navidad",
    "fuente": "La Vanguardia Cultura",
-   "url": "https://www.lavanguardia.com/cultura/20261222/11715139/coleccionista-juan-ybarra-dona-mnac-retrato-blasco-ibanez-pintado-torres-garcia.html",
-   "fecha": "2026-12-22",
+   "url": "https://www.lavanguardia.com/cultura/culturas/20261223/11711333/cinco-libros-regalar-navidad.html",
+   "fecha": "2026-12-23",
    "categoria": "Noticias",
-   "resumen": "La obra fue pintada en 1927, un año antes de la muerte del autor de 'Cañas y barro'"
-  },
-  {
-   "titulo": "José Carlos Rojo viaja al Paleolítico en su nueva novela, ‘El alma en la roca’",
-   "fuente": "El Faradio",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1ZLeDczT1Qwam4xQm9XQW1oLWQ5dlJRSDB6dHZ6TjhzbmVGZG96THozR0lBTFZzNjlPNHRCbDN4ZlByVk0zRkZMMlpsWGpmREZHenpfQVFON2FNaHVRVnFORE1peXlMQ1VLT280emg4NjJUcGFxblZfVlJhQ21JTDdMRVdlaVNRZEwxcE02R2dXSk5NYWZkZFgyMGVpN1R4dS1CVi1UUkxJcGlTaEV2M194VQ?oc=5",
-   "fecha": "2026-12-22",
-   "categoria": "Novedades editoriales",
-   "resumen": ""
-  },
-  {
-   "titulo": "La montaña leonesa inspira la nueva novela de suspense de Carlos Egia",
-   "fuente": "Heraldo de León",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY3A2X1FsSDJjalZzNXdhMGkzX2poWGZRZ0xzenJlOFFqcW5MX0g2dS1ScndkVEJqLUR6czJBVUlIUlZhTzZRdHdNd001Y3d3RmRrVEZLbnRabEVuOGpOc2xnOWdSQnF5NTNab3BmcGVtaFI3bU5jNWdxLVk4MHJFcmgxTHl1RC1JbjV2WXh3Vk9uaURYeE9hcjFTV01QdGU1ZTMwZmpTQXYxa3FyRC1fSmt4MjlESmw2ZnBpOdIBwgFBVV95cUxNcnREbjlEaHNJeU1Vd0NTanNJTERVMVdnVGdodUNEVFlXRW9WWkhFUVVMeC1xZThUcEZkdnhXanJ4SHMyaThTOGZhVjhLb2tlVlZrZDFkaGhpZFFfOVAxX2lKTTJZM0pESXRqc1I5aGVDSzVIakFhejhRTWZ5elZwWmVDSmk5dnJUYU1zS1I0V1BEVGN0MEtjdzlDSlVTMkZfTjUwbEFQNmhqQWJnd1FJYTItV3dNWEtiX29pbzZYRHdCZw?oc=5",
-   "fecha": "2026-12-22",
-   "categoria": "Novedades editoriales",
-   "resumen": ""
-  },
-  {
-   "titulo": "Cuando Bécquer tuvo que enfrentarse a sus propias leyendas: la nueva novela de Alejandro Marcos",
-   "fuente": "El Placer de la Lectura",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQR1JmWjB3UlhZandNUTAwWWplRXpsMm10cGZBRFhOSldsSUlZcjRJQkFGOVRqTENsRVYtcEJRQks0TjFwbEE5RkFQdTBZSzRXdjF4aURnNHRZZldNUzJXeC1fRFhKWUhiYjBTODRSSEhaazdkN0x5RXY4cXNQT1M2NzVzbk1XNEJqMklkM1JDSEtFOXBQenpyWXk5SGhVVU10MU9mSlJyZllGZ3Y2UFhFTlRJTXBQVU5zU1pxcVpiYTJtQTh6a20xV3ItSXk3N0NUWnFVVktB?oc=5",
-   "fecha": "2026-12-22",
-   "categoria": "Novedades editoriales",
-   "resumen": ""
-  },
-  {
-   "titulo": "Diez novelas optan al Premio Òmnium a la Mejor Novela del Año",
-   "fuente": "Ajuntament de Barcelona",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWlF2TDRPTDd1TUtwUGFldjNXQ2dBa2VWYTFzSzk2N2NCOGx1dW9oOVJuSHBqRHZFbHlXR3N4YmhsV0d3TldvS2J1LTUydWFJdDg2azFPdXFFclRzVVkyQlBxV2g0M3lsT3UzckRhYjM1aUFvaGJhMVk1VTU4X0l5cm45LUNXNi1nU0w0VG14b2FWSV9EdUdBRTkxNDRvMTF2SHdqZDdjdFRxcGFqcmQxUlpjSFpPZmc2WFVpUUVyaXljSVNxb1ZTOHhwRW1LUQ?oc=5",
-   "fecha": "2026-12-22",
-   "categoria": "Premios",
-   "resumen": ""
-  },
-  {
-   "titulo": "El Ayuntamiento de Nava de la Asunción entrega los premios del certamen escolar de poesía y microrrelatos",
-   "fuente": "El Adelantado",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX1ZlZFpUcDEyOXA5UUpwU3o2YTctdDJWaUd4Y3VBQldzVFdyWVFqZ3pONnhRMDhTNmtDVllFUUI1azRHX2lYNFAyU1JjTlRBOGxQeDcwM1dMMWU0YVpUc1NVS0dqVUxkZWZXY2FodUcyQUR3STRhZkpaeXhkZjh2WTA2YnlVWjBHTlVGUWdYVEV0OWNldEQ4WHVJOE53WTA1MktHNzE3VmhIYWhZRXlnMzdxb3FZajRJWGZZUDZKYk9EOTFQbHhhRw?oc=5",
-   "fecha": "2026-12-22",
-   "categoria": "Premios",
-   "resumen": ""
+   "resumen": "Cinco títulos imprescindibles de Libros de Vanguardia, de Rosalía y León XIV al arte, la salud y la adaptación humana"
   },
   {
    "titulo": "Diez mujeres, una pregunta: qué queda de Ravensbrück",
@@ -1181,14 +1189,6 @@
    "fecha": "2026-12-20",
    "categoria": "Noticias",
    "resumen": "¿Qué es lo primero que nos viene a la cabeza ante la palabra «belleza»? Estoy seguro de que a cada una de las personas que lean este artículo le habrá venido a la mente una idea distinta. ¿Un ser querido? ¿Un paisaje…"
-  },
-  {
-   "titulo": "¿Hasta dónde va a llegar la poca vergüenza de expoliadores como Anthropic?",
-   "fuente": "Jot Down",
-   "url": "https://www.jotdown.es/2026/12/hasta-donde-va-a-llegar-la-poca-verguenza-de-expoliadores-como-anthropic/",
-   "fecha": "2026-12-20",
-   "categoria": "Noticias",
-   "resumen": "A los que iban a ser la inteligencia artificial buena —y han acabado siendo la inteligencia artificial puritana— les pago religiosamente unos doscientos euros al mes. Con Claude, que es lo que me dan a cambio, estoy…"
   },
   {
    "titulo": "Nace el Premio Nacional de Composición Así Nacen las Canciones",
