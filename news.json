@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T13:42:03.197Z",
+ "actualizado": "2027-01-02T12:17:14.582Z",
  "fuentes": [
   "Zenda",
   "Babelia (El País)",
@@ -13,6 +13,398 @@
   "Google Noticias"
  ],
  "items": [
+  {
+   "titulo": "Te rogamos Señor que el libro contenga literatura",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/te-rogamos-senor-que-el-libro-contenga-literatura/",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": "Para demostrárnoslo, Mario Crespo (Santander, 1975) ha construido primero y después ha cohesionado los seis grandes bloques que articulan Donde Álvaro Pombo. Una enumeración incompleta: Preliminares, Santander, La…"
+  },
+  {
+   "titulo": "5 poemas de Libro de las razones equivocadas, de Diego Roel",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/5-poemas-de-libro-de-las-razones-equivocadas-de-diego-roel/",
+   "fecha": "2027-01-02",
+   "categoria": "Premios",
+   "resumen": "Ganador del Premio Loewe de Poesía, Diego Roel despliega una escritura de extraordinaria sensibilidad, en la que el lenguaje, la luz y el silencio se funden hasta desdibujar los límites entre el mundo exterior y la…"
+  },
+  {
+   "titulo": "Antes de que se seque el barro",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/antes-de-que-se-seque-el-barro/",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": "Una economía que apenas necesite trabajo humano podría traer bienestar para todos o fractura social. La diferencia dependerá de lo que acordemos ahora, mientras todavía podemos darle forma. *** —Otra vez el pulgar —dice…"
+  },
+  {
+   "titulo": "La violencia y la burla, de Albert Cossery",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/la-violencia-y-la-burla-de-albert-cossery/",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": "Esta novela tiene como escenario una ciudad de Oriente Próximo gobernada por un tirano grotesco. Un pequeño grupo de disidentes ha decidido combatirlo utilizando la burla como arma principal. Sin que él lo sepa,…"
+  },
+  {
+   "titulo": "Oler el viento: así escribí Saber leer en el desierto",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/oler-el-viento-asi-escribi-saber-leer-en-el-desierto/",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": "Una mujer emprende una búsqueda desesperada para averiguar si su hermana fue víctima de un prestigioso director de cine denunciado por varias actrices por violación. Un cuaderno escrito durante el rodaje parece contener…"
+  },
+  {
+   "titulo": "Zenda recomienda: La violencia es lo mío, de Raymond Chandler",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/zenda-recomienda-la-violencia-es-lo-mio-de-raymond-chandler/",
+   "fecha": "2027-01-02",
+   "categoria": "Libros de música",
+   "resumen": "La propia editorial apunta, acerca del libro: “En los cuatro relatos que integran La violencia es lo mío, segundo volumen de los relatos de Raymond Chandler, el autor terminó de perfilar los rasgos esenciales de lo que…"
+  },
+  {
+   "titulo": "Nuestras Sóniechkas",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/nuestras-soniechkas/",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": "Mi Sóniechka es un relato de amor y poesía. Es, además, una historia que reconstruye el ambiente artístico e intelectual del Moscú posrevolucionario de los años 1919 y 1920. En 1919, Marina Tsvietáieva conoce a Sofia…"
+  },
+  {
+   "titulo": "La revolución del 27: La galaxia cultural que reconectó a España con la modernidad",
+   "fuente": "Babelia (El País)",
+   "url": "https://elpais.com/babelia/2027-01-02/la-revolucion-del-27-la-galaxia-cultural-que-reconecto-a-espana-con-la-modernidad.html",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": "Una explosión de talento literario y artístico iluminó unos años de creación sin precedentes. La Guerra Civil trajo después la muerte y el exilio, pero su legado para el futuro fue inmenso"
+  },
+  {
+   "titulo": "Lorca y la Generación del 27: el teatro del futuro lo soñaron los poetas",
+   "fuente": "Babelia (El País)",
+   "url": "https://elpais.com/babelia/2027-01-02/lorca-y-la-generacion-del-27-el-teatro-del-futuro-lo-sonaron-los-poetas.html",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": "En el centenario del movimiento literario y artístico, las salas españolas reivindicarán el espíritu de una transformación escénica que su tiempo no pudo asumir, con el omnipresente Lorca al frente"
+  },
+  {
+   "titulo": "Los seis libros de la semana: la eterna batalla entre Esparta y Atenas y la explosión cultural (y festiva) en la Alemania de entreguerras",
+   "fuente": "Babelia (El País)",
+   "url": "https://elpais.com/babelia/2027-01-02/los-seis-libros-de-la-semana-la-eterna-batalla-entre-esparta-y-atenas-y-la-explosion-cultural-y-festiva-en-la-alemania-de-entreguerras.html",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": "Los críticos de ‘Babelia’ reseñan lo nuevo de Juan Cárdenas, Eduardo Bravo, Leila Sucari, Adrian Goldsworthy y dos volúmenes recientes de Francisco Uzcanga"
+  },
+  {
+   "titulo": "El retorno de lo salvaje (en Canarias)",
+   "fuente": "Babelia (El País)",
+   "url": "https://elpais.com/babelia/2027-01-02/el-retorno-de-lo-salvaje-en-canarias.html",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": "De las momias guanches a la antropofagia brasileña, una brillante exposición en el TEA de Santa Cruz de Tenerife desmonta los imaginarios coloniales que oponen la civilización con la barbarie"
+  },
+  {
+   "titulo": "Jane Austen no necesita que la expliquen",
+   "fuente": "Babelia (El País)",
+   "url": "https://elpais.com/babelia/2027-01-02/jane-austen-no-necesita-que-la-expliquen.html",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": "La nueva adaptación de ‘Orgullo y prejuicio’ a cargo de Netflix hace explícita una crítica social que la escritora inglesa nunca tuvo que subrayar para incomodar a sus lectores"
+  },
+  {
+   "titulo": "‘Sinfonía Goya’, un mapa sinfónico de notas y silencios",
+   "fuente": "Babelia (El País)",
+   "url": "https://elpais.com/babelia/2027-01-02/sinfonia-goya-un-mapa-sinfonico-de-notas-y-silencios.html",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": "El compositor Joan Valent afronta el fascinante reto de explicar al genio aragonés desde la contemporaneidad y el simbolismo"
+  },
+  {
+   "titulo": "Baile Entero, folk de otra dimensión",
+   "fuente": "Babelia (El País)",
+   "url": "https://elpais.com/babelia/2027-01-02/baile-entero-folk-de-otra-dimension.html",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": "El percusionista Pablo Martín Jones toma Peñaparda, en Salamanca, como epicentro del baile tradicional, pero lo trasciende con un latido casi cósmico"
+  },
+  {
+   "titulo": "‘Me gusta ser una zorra’: las tácticas de siempre para desestabilizar orquestadas por la derecha",
+   "fuente": "Babelia (El País)",
+   "url": "https://elpais.com/babelia/2027-01-02/me-gusta-ser-una-zorra-las-tacticas-de-siempre-para-desestabilizar-orquestadas-por-la-derecha.html",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": "Eduardo Bravo examina el escándalo Las Vulpes, cuya televisada empezó una caza de brujas nacional-católica que comparte no pocos paralelismos con la actualidad"
+  },
+  {
+   "titulo": "Poema «Qué gran ilusión», de Gustavo Gac-Artigas",
+   "fuente": "Todoliteratura",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOXNSdmJGVFgyMTZfdW5rV1VPOGcyOVRwV21ST3MxS3JPMzJjMEdTQzljX2dqM0RLbnpKcWhKc19KV3pXSWhWRmlXMVdGZ2lIRjl0bU1KMjgzWEFPWDZHRXpPaFZuMFhTWk5hNVhzYzJjSkxDdUlUUmlRREFScjVtOHQxbk1oWWljM1kxYg?oc=5",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": ""
+  },
+  {
+   "titulo": "Entrevista a un poeta y su vocación literaria",
+   "fuente": "Todoliteratura",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jZVJGM1hKTDNrYmhNZm1IOW0teE5Qb29HUnMzTlI5Zkx5LTlCZVByTDNRNHYyYVRIY2c0c1g4VWVTcXJWeWRZNmkwVFRtMjgzcTJzSHRDWQ?oc=5",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": ""
+  },
+  {
+   "titulo": "Muere el actor y cómico Raúl Cimas a los 50 años",
+   "fuente": "elDiario.es Cultura",
+   "url": "https://www.eldiario.es/cultura/muere-actor-raul-cimas-50-anos_1_13770061.html",
+   "fecha": "2027-01-02",
+   "categoria": "Novedades editoriales",
+   "resumen": "El humorista protagonizó series como 'Poquita fe' y fue parte de programas icónicos que redefinieron el género, como 'Muchachada Nui' o 'La Hora Chanante' Ha fallecido el actor y c&oacute;mico Ra&uacute;l Cimas a los 50…"
+  },
+  {
+   "titulo": "El ensayo de Purificació Mascarell a partir de la incertidumbre de transmitir un legado",
+   "fuente": "La Vanguardia Cultura",
+   "url": "https://www.lavanguardia.com/cultura/20270102/11720364/purificacio-mascarell-borumballes-literatura-lengua-incertidumbre-legado.html",
+   "fecha": "2027-01-02",
+   "categoria": "Novedades editoriales",
+   "resumen": "La escritora publica un canto de amor al valenciano en ‘Borumballes’"
+  },
+  {
+   "titulo": "Thomas Mann (o cuando la cultura no es neutral)",
+   "fuente": "La Vanguardia Cultura",
+   "url": "https://www.lavanguardia.com/cultura/culturas/20270102/11718827/thomas-mann-cultura-neutral.html",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": "La defensa que el autor alemán hace de la democracia no se limita al mecanismo electoral; apela a la responsabilidad individual"
+  },
+  {
+   "titulo": "La leyenda artúrica según John Steinbeck",
+   "fuente": "La Vanguardia Cultura",
+   "url": "https://www.lavanguardia.com/cultura/culturas/20270102/11718803/rey-arturo-steinbeck-edhasa.html",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": "El autor de 'Al este del Edén' dedicó varios años a actualizar las andanzas de los caballeros de Camelot, pero su libro se publicó póstumamente"
+  },
+  {
+   "titulo": "Alud de libros que vinieron del frío",
+   "fuente": "La Vanguardia Cultura",
+   "url": "https://www.lavanguardia.com/cultura/culturas/20270102/11716352/alud-libros-vinieron-frio.html",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": "Una selección de las muchas propuestas con temática invernal que llegan en este arranque de 2027 y que quizás tengan que ver con la preocupación por el cambio climático y los cataclismos meteorológicos"
+  },
+  {
+   "titulo": "Una gran novela de amor lésbico",
+   "fuente": "La Vanguardia Cultura",
+   "url": "https://www.lavanguardia.com/cultura/culturas/20270102/11716351/gran-novela-amor-lesbico.html",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": "La nueva obra de Cristina Peri Rossi aborda la historia de la relación entre dos mujeres a través de una mezcla entre novela y enciclopedia sobre la misma autora y su mundo"
+  },
+  {
+   "titulo": "El escritor cañista",
+   "fuente": "La Vanguardia Cultura",
+   "url": "https://www.lavanguardia.com/cultura/culturas/20270102/11716349/escritor-canista.html",
+   "fecha": "2027-01-02",
+   "categoria": "Noticias",
+   "resumen": "Una gran traducción de August Bover del libro de prosas, leyendas y recuerdos que Joan Sebastià Pons, poeta de Illa, publicó en 1945 en francés y que enamoró a Colette"
+  },
+  {
+   "titulo": "Blai Bonet, el hereje creyente",
+   "fuente": "La Vanguardia Cultura",
+   "url": "https://www.lavanguardia.com/cultura/20270102/11716346/blai-bonet-hereje-creyente.html",
+   "fecha": "2027-01-02",
+   "categoria": "Novedades editoriales",
+   "resumen": "La próxima publicación de la esperada biografía firmada por Carles Rebassa invita a recuperar un autor cuya vida y escritura siguen planteando preguntas incómodas: el inclasificable escritor mallorquín convirtió su…"
+  },
+  {
+   "titulo": "Las novedades literarias de enero de 2027 que te robarán horas de sueño (porque no podrás dejar de leer)",
+   "fuente": "www.marie-claire.es",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORTVWR2laczZmMkhwbGtxVWVUNEEwbFNoQjc2SldieXZ4RmtpUFJpYlJVanR5WHg2c0tESks4dERfYlNrQXFUSWl1ajdRR1JKdjZRQVRab2pZYVY1MjdvYmVUSHhtREVycmtlU2tEa05CRzd6OFN5REJodG4zbXNnZA?oc=5",
+   "fecha": "2027-01-02",
+   "categoria": "Novedades editoriales",
+   "resumen": ""
+  },
+  {
+   "titulo": "Los Reyes Magos también hacen parada en una librería de Cáceres con más de 25 años de historia",
+   "fuente": "El Periódico Extremadura",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaGJ0ODMtdnhDV1Utb1N5Q2hXbk9GMmcyYnRWR21faV8wOWdldnNwRkNGbmdXQkVHOWVrZFN0MFBxUGN0Z2UyTHdMUGh4TFVhMHc4Z2FCMjhINEtHQmdna2RsVWF3akc4N0Q1OEpBN2ZnX0ZKU3MtUlpVMUxkbFdHOUc3WGFnakFyc2FkTDd2Q2ktSHlQNklOY1ZMR2dER0dwZTlOOGlYMGZLekdSOFVHMDl4SjjSAboBQVVfeXFMTkI0b3FWU3hQb0EzTGIweXVuVXphenlTR0FTNEZpYWxwUTlWMXp6RlRyMlU3UEI4ck05My1mMEZ4TjkzOE5wR3ZGMktQdmNfX3M5SnV5T1c4cTFjM3E0U2ttYlpLQ2ZvYVFNMnZjQndvV0tiaTBMT3lOa2VTa0VkS2R6ZVpPMXY2dmdlUlFrWTlNd292S04wa1B5RmFiWnNldGx2dVFwTkx1X2VqUlQydmR1NWMxVUZSRE1n?oc=5",
+   "fecha": "2027-01-02",
+   "categoria": "Novedades editoriales",
+   "resumen": ""
+  },
+  {
+   "titulo": "Elia Barceló tiene nueva novela para 2027: Donde habita el silencio llegará junto al regreso de una de sus novelas de éxito",
+   "fuente": "El Placer de la Lectura",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQM0RQLXMyR25SV3ktZ3pjMHNFeUJHX3NMUnZXbEZFcVljanZLRkE3SGRQTU1QOU1rNU5lbHEwR1dYS0paZHFBX0EyS2VISHBVNXVpR1AxLU84a1JPZldJWXV6a01WSnpQdThpOTBRQVBudUJ2bWNXX251cHJsVzlRa2ZVazhkc2FDQVdfNmJTak1fVlFraDFsUTFPemN3Si1EdVZ4QUpDb0NRT2R5OHJUS28zc3NRSXpoQjZVQnN4ZmJ6SkoxMVhhYWtaUHoxMzQta05uQlNxNEdkNDd4ZUpLX3cxLTlkeU5yTUFKSzV0WWZIT1AtZF80RU92NA?oc=5",
+   "fecha": "2027-01-02",
+   "categoria": "Novedades editoriales",
+   "resumen": ""
+  },
+  {
+   "titulo": "El farmacéutico gaditano Jesús Romero desmonta los grandes mitos de la salud en su nuevo libro 'Vais a flipar con esto'",
+   "fuente": "COPE",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPc2J5NHVfTGxMVXpMZWdkQ1FpZnRBeXVHaDYwNTN4Q2VMN3VjUF9mTXlOZThrM1JaY3pRVHhVUkpwMHp1N1ZLSlZVMzZLV2cxSUJ1Mi1SQ05rS1daQV9HNFUwRTRZcmpMS015OFNLak9NVDRyQ3lvR054ZGgydnM2aFRERGtlb082TFFmWjZwNWdjZjVNYkZaNVpySkh6UWNESFBNLVpuelJEUGR4dmJ0MGdsUUw2MEJiYi1MTmFJamRhTXVDVlNXdFJRS3E4VEJXdUVrVUE5ZEZJSmRvQ2pYVEcxSlpKRUVfbUJJTDNhSHhsWmt0aTkwMG1aTXE3azA0U0Jta3J3N1psRm9rUTJrYVR30gGXAkFVX3lxTFA5ck85Y0RyM3Q2SDNacjU2OEhQdVowUUNkY0JPUkdQQmd2ajZYSVpaQ2lMbWZBN1hyZWZpM1FGLWJsOV9XWXNudFVVQ2huVzdkM2RXUXJnNVZ5QkhUYV8wa2htODM3aEpWOUVZREl0NWp2aEtSSzdDRHRkN2NMallaRW80eHZWRFpvVExfU3EyYWI4VWUweldKekw4M1BOX2xBLXlEbnVpUldDYWd4d0FmSUNKd3A3R2ZpTTlYZlFCNE5rbjU0ajV2UGxKVlZyOXAtWWhWZnNUc1hnMzhCQXhmRjBOTm9WRm4wdnpPY0lZQ2J5Mmx6d2ZpQjltbFF6ck1sTXZPMHhlTTJndG5WNU9KbnZYQkRsYw?oc=5",
+   "fecha": "2027-01-02",
+   "categoria": "Novedades editoriales",
+   "resumen": ""
+  },
+  {
+   "titulo": "La Editorial Molino publicará el 4 de febrero la novela EL ÚLTIMO TESTIMONIO de Veronica Roth, conclusión de la duología LA SEXTA FACCIÓN que continúa la…",
+   "fuente": "Distópolis",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPU0Y2Ulp6ZTVJcDVzeXBMc1RaN2FSRzJNNXBRckZSWm01YVE1djNZVUJGMUNIXzhMcUNmMFZkLXBmcnVQRWg3b08xbXZ5d2xVR2t0b1VwZkRLdTVENTdhSm9QZ2IxdlhtZ09BMjlaZWpvQlZkOWRkbHNSYUF5WTlaejU1OFlsYmxKZkg5a2pVV1pQUFQzeWhDaVlUZ1FKU1hCYnRBN1ZwdVVNMm9Oa00zallGU28tMlZDbkRPWlFKMVVxWXA2MEhvZjFpQXJELUZnb280VV9fTlI5bjlrZU1TZnZZZ0xQdGxYSUN4X3h2RmMyTzlwTEd3VU5ubktYTHdkSmR5OUVEVGg5bzhnYWNQUngwNDFsbkdlRWc1eXdnQ0RiT09uekZHbXpwdXNGY3BFa2c?oc=5",
+   "fecha": "2027-01-02",
+   "categoria": "Novedades editoriales",
+   "resumen": ""
+  },
+  {
+   "titulo": "Paterna de Rivera lanza la tercera edición del libro de su cantaor Rufino, que antes de flamenco es poeta",
+   "fuente": "lavozdelsur.es",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN0h5MERRWk9nNWJtcFlyMUdrWVJxSDVYWl9BNXJSUUxBQm9ueldzUkowUVU5aXBQejZ2Q3owWWVZVHRKUlM3d1pRSUs1OGhVQnh4cDlsYXZuMWt1cDcyQ1laRkhJLXY2cE9tSG4yMDFvU0dMcjh6R2pxbVBabThsZjBaSHJJdHVOX25aOXk0NlY3ZWlkLWFoWUdqZTBLVEtiZDNvOVVfWnBIeEtMei1kc1lsNy1qVFlNQ1poQUw0ZWNjQThsMndCQktMUFc1Y3A4XzBuR0dvRFJXenFx?oc=5",
+   "fecha": "2027-01-02",
+   "categoria": "Libros de música",
+   "resumen": ""
+  },
+  {
+   "titulo": "Por qué escribir un libro y un libro sobre jardines hoy en día",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/por-que-escribir-un-libro-y-un-libro-sobre-jardines-hoy-en-dia/",
+   "fecha": "2027-01-01",
+   "categoria": "Noticias",
+   "resumen": "La raíz busca más hondo que lo que es aparente. En este proceso, acumula nutrientes, no por el mero deseo, o instinto, de acumular, sino para transformarlos más tarde en hoja, en rama, en tronco, en flor, en fruto, en…"
+  },
+  {
+   "titulo": "Alba Muñoz: «El arte tiene que ensuciarse las manos, tiene que tocar la verdad»",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/alba-munoz-el-arte-tiene-que-ensuciarse-las-manos-tiene-que-tocar-la-verdad/",
+   "fecha": "2027-01-01",
+   "categoria": "Noticias",
+   "resumen": "Alba Muñoz está dispuesta a mostrar la grisura que esconden los grandes conceptos que jalonan los titulares de los medios: maternidad, sacrificio, individualismo, conciliación, igualdad, deseo… La puerta de fuego es un…"
+  },
+  {
+   "titulo": "Billy el Niño (y II)",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/billy-el-nino-y-ii/",
+   "fecha": "2027-01-01",
+   "categoria": "Noticias",
+   "resumen": "VIII Pesaban sobre él sendas órdenes de captura por los asesinatos del sheriff Brady y de Perdigón Roberts, pero lo cierto es que ninguno de los participantes en la guerra había sido juzgado por los crímenes cometidos…"
+  },
+  {
+   "titulo": "Weimar, a escena",
+   "fuente": "Babelia (El País)",
+   "url": "https://elpais.com/babelia/2027-01-01/weimar-a-escena.html",
+   "fecha": "2027-01-01",
+   "categoria": "Noticias",
+   "resumen": "Francisco Uzcanga Meinecke viaja a la Alemania de entreguerras a través de un semanario emblemático y de una actriz y bailarina transgresora, Anita Berber, para retratar su efervescencia"
+  },
+  {
+   "titulo": "Gran floración de libros europeístas",
+   "fuente": "Babelia (El País)",
+   "url": "https://elpais.com/babelia/2027-01-02/gran-floracion-de-libros-europeistas.html",
+   "fecha": "2027-01-01",
+   "categoria": "Noticias",
+   "resumen": "En el 40º aniversario de la entrada de España en la UE, varios libros abordan los retos que afronta el continente, del auge del nacionalismo radical al malestar económico, pasando por las tensiones en torno a la…"
+  },
+  {
+   "titulo": "Son mucho más que animales: ocho historias para entender por qué hay que proteger al lince",
+   "fuente": "Ahora Qué Leo (laSexta)",
+   "url": "https://www.lasexta.com/ahoraqueleo/libros/son-mucho-mas-que-animales-ocho-historias-entender-que-hay-que-proteger-lince_202701016b3626b9a7447d0a78cfcac2.html",
+   "fecha": "2027-01-01",
+   "categoria": "Novedades editoriales",
+   "resumen": "Michał Figura, Aleksandra Mizielińska y Daniel MizielińskiTraducción: Katarzyna MoloniewiczEditorial: MaevaAño de publicación original: 2025Necesitan encontrar su lugar en el mundo. Son ocho linces, ocho historias…"
+  },
+  {
+   "titulo": "Mi primer libro de dibujo. Mis personales favoritos",
+   "fuente": "Librotea (elDiario.es)",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ0ljMW9Xa2JOOHJnRVFvVHYzX1ZKdEZQNEJnOG5UZUF5MHk4ZDdsTzJtSGNjN2ZUYVJTYUZOWXppZDQ3YVhJeGdMYTRuNHNLY191WUpNVlpzRnNRY242blU5eDhsblJKU0ZnMVNIWW9YUktrNFJ3TjlhZFI1ZDRwUGNmRFZ6LU1hbEhHOGNacw?oc=5",
+   "fecha": "2027-01-01",
+   "categoria": "Noticias",
+   "resumen": ""
+  },
+  {
+   "titulo": "Los maestros en el espejo, ensayos autoetnográficos",
+   "fuente": "Librotea (elDiario.es)",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdXBFV0ZtYnBUUkVsWnQ5bGVpclZzVUxZSkpaUm5GVTZrWWxsa1FveGpiX3RfdVlwVldaLWdxak9oQU5JTUlHaGZpcF9Ga3d5bHhSMWxhSXZYNVNFMVdaNmExYUJRdk52aWVoTzBTQ0dheVJQSzZfS1RDdnRnNTFfYW51NnQwQ1pmaUx2Q1p2Zw?oc=5",
+   "fecha": "2027-01-01",
+   "categoria": "Noticias",
+   "resumen": ""
+  },
+  {
+   "titulo": "Las personas en el Derecho. Perfiles. Libro Homenaje a Caridad del C. Valdés Díaz",
+   "fuente": "Librotea (elDiario.es)",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWlfbTRtZDQtZVpscEprV0RUZk9kLUxnazVRQUxoelZtZHh3VndVeFZUaVNlLXV1cWM2MlJqd2ZZMVBPbVhjdnoxbUV2eHZ0VDBUWXg3UU1pb2xpWDd5dzY5Vmp3UmJEN0gtS2VnU3ljbzZzY19udDNXZ01oaWFTd2hsdEtneWlnczlzR1ZzZ25tNnk4MHJ0bU90R0ROeFFKVFdxNUZjQUtIa3BsbXFnVWhCMkw?oc=5",
+   "fecha": "2027-01-01",
+   "categoria": "Noticias",
+   "resumen": ""
+  },
+  {
+   "titulo": "Cuentos cortos para dormir de la madre naturaleza",
+   "fuente": "Librotea (elDiario.es)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVWo1eE9vcWNlcmZoX2NDVmxINDR6WjRxYmlVVlI3NHBSVkItaGJGaUZ2bDR2TktBTVp1ODV0aGpYOTJTeS12MHFaTk5heXhmeFBqQmFFVTB2Y1luVmhleFNqT3R4dTVvcUVzTkFXZ1hNeDlMeFZTTjJ0LUE4c09Xalc1QkdmeVRzVWo0NGRn?oc=5",
+   "fecha": "2027-01-01",
+   "categoria": "Noticias",
+   "resumen": ""
+  },
+  {
+   "titulo": "La Flor del Cactus reúne literatura de humor",
+   "fuente": "Todoliteratura",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CemZxNHRIUF9xd1NhYUJrUXA1a1hvRlF4NExweDBCN3NrWFFfUGxNT1NkVjVGTHVpOHVYU0JBRWNKQVhRNDdNQk5FY1RTWkxfUUd3NmdSVQ?oc=5",
+   "fecha": "2027-01-01",
+   "categoria": "Noticias",
+   "resumen": ""
+  },
+  {
+   "titulo": "Sublevación militar",
+   "fuente": "Biblioteca Virtual Miguel de Cervantes",
+   "url": "https://blog.cervantesvirtual.com/sublevacion-militar/",
+   "fecha": "2027-01-01",
+   "categoria": "Noticias",
+   "resumen": "El 1 de enero se cumple el aniversario de la sublevación militar de Rafael del Riego en Las Cabezas de San Juan con la que"
+  },
+  {
+   "titulo": "Derrumbes, derribos y robos: el 2026 pasa factura al patrimonio español más frágil",
+   "fuente": "elDiario.es Cultura",
+   "url": "https://www.eldiario.es/cultura/derrumbes-derribos-robos-2026-pasa-factura-patrimonio-espanol-fragil_1_13766378.html",
+   "fecha": "2027-01-01",
+   "categoria": "Noticias",
+   "resumen": "Palacios, iglesias y castillos evidencian el abandono y la falta de inversión en el mundo rural, mientras la reiterada sustracción de importantes tesoros históricos sacude la seguridad de los museos españoles Jerez, la…"
+  },
+  {
+   "titulo": "Así será el cine de 2027: de Shrek a Scorsese con más Vengadores y la película de ‘Zelda’",
+   "fuente": "elDiario.es Cultura",
+   "url": "https://www.eldiario.es/cultura/cine/sera-cine-2027-shrek-scorsese-vengadores-pelicula-zelda_1_13765842.html",
+   "fecha": "2027-01-01",
+   "categoria": "Premios",
+   "resumen": "Mientras Hollywood se obstina en alargar franquicias recurriendo a videojuegos y superhéroes, el género de terror vuelve a ir a por todas y los grandes autores preparan nuevos trabajos Resumen del año - Las mejores…"
+  },
+  {
+   "titulo": "Muere a los 73 años Louie Pérez, uno de los fundadores de Los Lobos, la mítica banda que triunfó con 'La Bamba'",
+   "fuente": "elDiario.es Cultura",
+   "url": "https://www.eldiario.es/cultura/muere-73-anos-louie-perez-fundadores-lobos-mitica-banda-triunfo-bamba_1_13769103.html",
+   "fecha": "2027-01-01",
+   "categoria": "Premios",
+   "resumen": "En un mensaje en su web y sus redes sociales, la banda de rock mexicano-estadounidense explicó que el fallecimiento se produjo en la tarde del jueves, si bien no ofrecieron detalles acerca de las causas ni del lugar…"
+  },
+  {
+   "titulo": "La Generación del 27, que supo equilibrar vanguardia y tradición, cumple cien años",
+   "fuente": "La Vanguardia Cultura",
+   "url": "https://www.lavanguardia.com/cultura/20270101/11719749/centenario-generacion-27-nuevos-publicos.html",
+   "fecha": "2027-01-01",
+   "categoria": "Libros de música",
+   "resumen": "Muestras, libros y conciertos revivirán durante este año a unos autores cuyo mundo quedó truncado por la guerra y el exilio"
+  },
+  {
+   "titulo": "¿Puede una familia reconstruirse? Ana Alemany explora el dolor y el perdón en su nueva novela",
+   "fuente": "65 y más",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNczdlM1BSMG56WDdmQ1BrbXFUSktZOGhTcS1HQnc4dDFGdWxIeFFLR19feDcwU3FaY3ZUdmNrSzQ1Z2l3OE5JOHByTlJnODFlZWJZOFFLbmxUNFExOVBvSGhXcHNyT3JsUk5rSHRENTVnbjBxcDJMbXhSYkZDN21ZYnlpaFd4UGxuSkZGZTM0TWRWQ3lJWGczN25URUZTbTlULXUwNDVQWmp5TFFFc0R3ejBmQm9mVzgzZFF6Z3JvcUo0MXNoWnI2Qg?oc=5",
+   "fecha": "2027-01-01",
+   "categoria": "Novedades editoriales",
+   "resumen": ""
+  },
+  {
+   "titulo": "De Rosalía a Antonio Vega y David Summers: seis libros para regalar a los amantes de la música según El País",
+   "fuente": "El Placer de la Lectura",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYmx1TGdod2JEN3o5VE1qWTRtZ2hhM0t4YXRZV1Y0SlNLU0lHWDVwXzFrNnQyUjVyQ2hXdnZiSnVuTVNYRWNqNkx6VWR4ckNGQldzeTVWRXkzalJvV1NyVXkxOTF2RTlUNEtVZ1RPMjk0a18wcElHVUUtaWcyNzdtZzRBbExMeVpYWXBVa216TzV5aTFnTnh0YXM4MFNxbVRuWGZQNlFCeG9YbXQ4a2V5Y2VmWjl2MnRmNTdnVDE5OGVkcFdFU1JjNkFhWl9EU1lDZC1tZWpiTTdUdEpMZ2o0S0IxMnJGOUU?oc=5",
+   "fecha": "2027-01-01",
+   "categoria": "Libros de música",
+   "resumen": ""
+  },
   {
    "titulo": "Las aceitunas",
    "fuente": "Zenda",
@@ -78,62 +470,6 @@
    "resumen": "Total, que he vuelto a estas entrañables lecturas acuciado por el interés que me ha despertado Ahí fuera gritando, la antología del llamado black horror compilada por Jordan Peele, y he dejado la música para esos largos…"
   },
   {
-   "titulo": "Weimar, a escena",
-   "fuente": "Babelia (El País)",
-   "url": "https://elpais.com/babelia/2027-01-01/weimar-a-escena.html",
-   "fecha": "2027-01-01",
-   "categoria": "Noticias",
-   "resumen": "Francisco Uzcanga Meinecke viaja a la Alemania de entreguerras a través de un semanario emblemático y de una actriz y bailarina transgresora, Anita Berber, para retratar su efervescencia"
-  },
-  {
-   "titulo": "Gran floración de libros europeístas",
-   "fuente": "Babelia (El País)",
-   "url": "https://elpais.com/babelia/2027-01-02/gran-floracion-de-libros-europeistas.html",
-   "fecha": "2027-01-01",
-   "categoria": "Noticias",
-   "resumen": "En el 40º aniversario de la entrada de España en la UE, varios libros abordan los retos que afronta el continente, del auge del nacionalismo radical al malestar económico, pasando por las tensiones en torno a la…"
-  },
-  {
-   "titulo": "Son mucho más que animales: ocho historias para entender por qué hay que proteger al lince",
-   "fuente": "Ahora Qué Leo (laSexta)",
-   "url": "https://www.lasexta.com/ahoraqueleo/libros/son-mucho-mas-que-animales-ocho-historias-entender-que-hay-que-proteger-lince_202701016b3626b9a7447d0a78cfcac2.html",
-   "fecha": "2027-01-01",
-   "categoria": "Novedades editoriales",
-   "resumen": "Michał Figura, Aleksandra Mizielińska y Daniel MizielińskiTraducción: Katarzyna MoloniewiczEditorial: MaevaAño de publicación original: 2025Necesitan encontrar su lugar en el mundo. Son ocho linces, ocho historias…"
-  },
-  {
-   "titulo": "Sublevación militar",
-   "fuente": "Biblioteca Virtual Miguel de Cervantes",
-   "url": "https://blog.cervantesvirtual.com/sublevacion-militar/",
-   "fecha": "2027-01-01",
-   "categoria": "Noticias",
-   "resumen": "El 1 de enero se cumple el aniversario de la sublevación militar de Rafael del Riego en Las Cabezas de San Juan con la que"
-  },
-  {
-   "titulo": "Muere a los 73 años Louie Pérez, uno de los fundadores de Los Lobos, la mítica banda que triunfó con 'La Bamba'",
-   "fuente": "elDiario.es Cultura",
-   "url": "https://www.eldiario.es/cultura/muere-73-anos-louie-perez-fundadores-lobos-mitica-banda-triunfo-bamba_1_13769103.html",
-   "fecha": "2027-01-01",
-   "categoria": "Premios",
-   "resumen": "En un mensaje en su web y sus redes sociales, la banda de rock mexicano-estadounidense explicó que el fallecimiento se produjo en la tarde del jueves, si bien no ofrecieron detalles acerca de las causas ni del lugar…"
-  },
-  {
-   "titulo": "La Generación del 27, que supo equilibrar vanguardia y tradición, cumple cien años",
-   "fuente": "La Vanguardia Cultura",
-   "url": "https://www.lavanguardia.com/cultura/20270101/11719749/centenario-generacion-27-nuevos-publicos.html",
-   "fecha": "2027-01-01",
-   "categoria": "Libros de música",
-   "resumen": "Muestras, libros y conciertos revivirán durante este año a unos autores cuyo mundo quedó truncado por la guerra y el exilio"
-  },
-  {
-   "titulo": "¿Puede una familia reconstruirse? Ana Alemany explora el dolor y el perdón en su nueva novela",
-   "fuente": "65 y más",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNczdlM1BSMG56WDdmQ1BrbXFUSktZOGhTcS1HQnc4dDFGdWxIeFFLR19feDcwU3FaY3ZUdmNrSzQ1Z2l3OE5JOHByTlJnODFlZWJZOFFLbmxUNFExOVBvSGhXcHNyT3JsUk5rSHRENTVnbjBxcDJMbXhSYkZDN21ZYnlpaFd4UGxuSkZGZTM0TWRWQ3lJWGczN25URUZTbTlULXUwNDVQWmp5TFFFc0R3ejBmQm9mVzgzZFF6Z3JvcUo0MXNoWnI2Qg?oc=5",
-   "fecha": "2027-01-01",
-   "categoria": "Novedades editoriales",
-   "resumen": ""
-  },
-  {
    "titulo": "Murakami, Woody Allen y Han Kang protagonizan un 2027 editorial marcado por el centenario de la Generación del 27",
    "fuente": "Diario Siglo XXI",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVTFKWlV4RkhNcXJZcU50SzFDMG42UlBZNmhfRGVsSXNCT0FaUVpBNmlJTjljdm03N1UwZExSc2x5RzI3UE40emNDbXQ5aUd4UGxIejRDaVEyZzVPME1sM1hBRjRJUlNUSjVuSVFmT3o0NVNJMVJ5VVozVnNfbkJENzFuR1VWeUk4MkJ5VGRVaFhfamlRdmExZUQ3UDl1SHVFRW9iS0swVExVVUR1S2dlSmFZVllhQWJ4b3ZIWGpBSVdHYWh5eTFvc1VndGhMUUlGc3lvN2JGb29PWUdiZFk1UWJ4UQ?oc=5",
@@ -142,52 +478,12 @@
    "resumen": ""
   },
   {
-   "titulo": "Series 2026: 20 recomendaciones",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/series-2026-20-recomendaciones/",
-   "fecha": "2026-12-31",
-   "categoria": "Noticias",
-   "resumen": "20 recomendaciones de entre las mejores series de 2026. La entrada Series 2026: 20 recomendaciones aparece primero en Zenda ."
-  },
-  {
-   "titulo": "He dicho silencio: una novela contra la tiranía del ruido",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/he-dicho-silencio-una-novela-contra-la-tirania-del-ruido/",
-   "fecha": "2026-12-31",
-   "categoria": "Novedades editoriales",
-   "resumen": "He dicho silencio se presenta como una colisión violenta entre la cultura y el abismo, utilizando la figura de un docente al límite para diseccionar la descomposición social contemporánea. El autor expone cómo el…"
-  },
-  {
    "titulo": "Veronica Raimo, escritora: “Siempre he percibido cierta violencia en el hecho de tener que decir la verdad”",
    "fuente": "Babelia (El País)",
    "url": "https://elpais.com/babelia/2026-12-31/veronica-raimo-escritora-siempre-he-percibido-cierta-violencia-en-el-hecho-de-tener-que-decir-la-verdad.html",
    "fecha": "2026-12-31",
    "categoria": "Noticias",
    "resumen": "Es una de las grandes revelaciones de la narrativa italiana de los últimos años. Tras el éxito de ‘Nada es verdad’, la escritora afianza su voz irónica y precisa en su libro de relatos, ‘La vida es breve, etcétera’"
-  },
-  {
-   "titulo": "Mike Mandel: un extraño en el encuadre",
-   "fuente": "Babelia (El País)",
-   "url": "https://elpais.com/babelia/2026-12-31/mike-mandel-un-extrano-en-el-encuadre.html",
-   "fecha": "2026-12-31",
-   "categoria": "Novedades editoriales",
-   "resumen": "Más de medio siglo después de su publicación original, se reedita el primer fotolibro del artista estadounidense, un experimento fotográfico que convirtió a desconocidos en compañeros de autorretrato"
-  },
-  {
-   "titulo": "Libro blanco del invierno",
-   "fuente": "Librotea (elDiario.es)",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FTk1JSUdCZU1UUlBWR04tWlQ2UlNucnNmUXctc20xNWpzU0ktR01PekdDcnNoMzIzSzRSWm5hZ1daTEQyX0tnNl81bWtEd1N0U3lpVlAyM1ZnVnVhY0QzemdEZ2xJUmF4alNjcWl3?oc=5",
-   "fecha": "2026-12-31",
-   "categoria": "Noticias",
-   "resumen": ""
-  },
-  {
-   "titulo": "Crítica de Crónica del rey pasmado en escena",
-   "fuente": "Todoliteratura",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU0g4cGxJRUEwZ1JfazRJYUszdVNfT3ZnelV1YkZMVnRHM1lqSTRaRlc3b0pQVEZjZ3NBZHlhOXhQQWh4dVUwN1RxT1JLQW9kMnAzTGdLUGRLejZJb3hwTnRERXdkQlRKUGMtcWh6OU81eVBack9xYzRhQmFDaTRtTWxENTBXV3liRXFn?oc=5",
-   "fecha": "2026-12-31",
-   "categoria": "Noticias",
-   "resumen": ""
   },
   {
    "titulo": "Historia en la Biblioteca Virtual Miguel de Cervantes",
@@ -262,11 +558,51 @@
    "resumen": ""
   },
   {
-   "titulo": "De Rosalía a Antonio Vega y David Summers: seis libros para regalar a los amantes de la música según El País",
-   "fuente": "El Placer de la Lectura",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYmx1TGdod2JEN3o5VE1qWTRtZ2hhM0t4YXRZV1Y0SlNLU0lHWDVwXzFrNnQyUjVyQ2hXdnZiSnVuTVNYRWNqNkx6VWR4ckNGQldzeTVWRXkzalJvV1NyVXkxOTF2RTlUNEtVZ1RPMjk0a18wcElHVUUtaWcyNzdtZzRBbExMeVpYWXBVa216TzV5aTFnTnh0YXM4MFNxbVRuWGZQNlFCeG9YbXQ4a2V5Y2VmWjl2MnRmNTdnVDE5OGVkcFdFU1JjNkFhWl9EU1lDZC1tZWpiTTdUdEpMZ2o0S0IxMnJGOUU?oc=5",
+   "titulo": "El certamen de literatura de humor 'La Flor del Cactus' recibe 1.511 obras en su segunda edición y consolida su proyección internacional",
+   "fuente": "El Independiente de Granada",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUmtaVlFmeHRiNEdxMTVjaWM5aENUQXhvcFFpSGJaS0prZEpzMWFLOWJqcVNPVlhZSnowaC1oeGlHRUFfamJ0aXR6NVRCbDlFUVlZN3daZFdkYVZLMVlVRWJWMnRZVUlBeFdxVHBOdTJMbmEzaW9GU1o2ZkVGenRJY2xMWTNKVUVWalZzaC11OGNHbVJldWI4Rm14MjN5VnJFOEdDbnUzR256MG05NGVMdkhoRWtsWWRFb2w3U21TRm94ZGtaWDZlb21ISVlMaUw4MXI4d1pxYw?oc=5",
    "fecha": "2026-12-31",
-   "categoria": "Libros de música",
+   "categoria": "Premios",
+   "resumen": ""
+  },
+  {
+   "titulo": "Series 2026: 20 recomendaciones",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/series-2026-20-recomendaciones/",
+   "fecha": "2026-12-31",
+   "categoria": "Noticias",
+   "resumen": "20 recomendaciones de entre las mejores series de 2026. La entrada Series 2026: 20 recomendaciones aparece primero en Zenda ."
+  },
+  {
+   "titulo": "He dicho silencio: una novela contra la tiranía del ruido",
+   "fuente": "Zenda",
+   "url": "https://www.zendalibros.com/he-dicho-silencio-una-novela-contra-la-tirania-del-ruido/",
+   "fecha": "2026-12-31",
+   "categoria": "Novedades editoriales",
+   "resumen": "He dicho silencio se presenta como una colisión violenta entre la cultura y el abismo, utilizando la figura de un docente al límite para diseccionar la descomposición social contemporánea. El autor expone cómo el…"
+  },
+  {
+   "titulo": "Mike Mandel: un extraño en el encuadre",
+   "fuente": "Babelia (El País)",
+   "url": "https://elpais.com/babelia/2026-12-31/mike-mandel-un-extrano-en-el-encuadre.html",
+   "fecha": "2026-12-31",
+   "categoria": "Novedades editoriales",
+   "resumen": "Más de medio siglo después de su publicación original, se reedita el primer fotolibro del artista estadounidense, un experimento fotográfico que convirtió a desconocidos en compañeros de autorretrato"
+  },
+  {
+   "titulo": "Libro blanco del invierno",
+   "fuente": "Librotea (elDiario.es)",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FTk1JSUdCZU1UUlBWR04tWlQ2UlNucnNmUXctc20xNWpzU0ktR01PekdDcnNoMzIzSzRSWm5hZ1daTEQyX0tnNl81bWtEd1N0U3lpVlAyM1ZnVnVhY0QzemdEZ2xJUmF4alNjcWl3?oc=5",
+   "fecha": "2026-12-31",
+   "categoria": "Noticias",
+   "resumen": ""
+  },
+  {
+   "titulo": "Crítica de Crónica del rey pasmado en escena",
+   "fuente": "Todoliteratura",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU0g4cGxJRUEwZ1JfazRJYUszdVNfT3ZnelV1YkZMVnRHM1lqSTRaRlc3b0pQVEZjZ3NBZHlhOXhQQWh4dVUwN1RxT1JLQW9kMnAzTGdLUGRLejZJb3hwTnRERXdkQlRKUGMtcWh6OU81eVBack9xYzRhQmFDaTRtTWxENTBXV3liRXFn?oc=5",
+   "fecha": "2026-12-31",
+   "categoria": "Noticias",
    "resumen": ""
   },
   {
@@ -342,30 +678,6 @@
    "resumen": "Se publica en castellano la cuarta novela de la autora barcelonesa, ‘Las pequeñas vampiras’"
   },
   {
-   "titulo": "La entrevista es del entrevistado",
-   "fuente": "Babelia (El País)",
-   "url": "https://elpais.com/babelia/2026-12-30/la-entrevista-es-del-entrevistado.html",
-   "fecha": "2026-12-30",
-   "categoria": "Noticias",
-   "resumen": "Se debería considerar siempre la conveniencia de pasar al personaje la transcripción, para que pueda corregir los errores"
-  },
-  {
-   "titulo": "Maia, memorias de una mustang marismeña",
-   "fuente": "Librotea (elDiario.es)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UMzZCMGtfUE40cXRMTzlvMS1ENWx3SjVvS2ZzR05WcURFX3h2VjZvQ3BTSjV2eUdTbVQtOXJ1aVFjcjRUcnZQQlhLTkQyUThPLVFKZ29HRk1KUEZfcV9tajdQS0NvVTE4SlBNV0FPcFR6R1d6bE9iczBMdEF3dUU?oc=5",
-   "fecha": "2026-12-30",
-   "categoria": "Noticias",
-   "resumen": ""
-  },
-  {
-   "titulo": "10 libros clásicos para empezar el año recomendados por grandes escritores y escritoras",
-   "fuente": "Librotea (elDiario.es)",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObXJvRmNyQU54cUxzakt6NmRmLTZOa3F2SWdIMFpXUEppTWFLa1RzQ2N4QlRjQWhhWng0TGJQX2gyVUlRamN3Z19XdnRFVTJtVkZKeWdwOURmRWpsaXRDZ0NST2U3Y0pZaGZqbTJtcGsxLU8xYkExOXlzSVBMOEZhejN0WjVrUG9GZmFaNEd3S0dheW1Ed3k2OXg5VC1tZm1oN0dOdE9hVTBBQQ?oc=5",
-   "fecha": "2026-12-30",
-   "categoria": "Noticias",
-   "resumen": ""
-  },
-  {
    "titulo": "\"Cobarde\", de Lucas Dhont: La guerra como puro teatro",
    "fuente": "Todoliteratura",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaHRjdEt6X25sUjNPdTl5UHo1bWFqQTlydk5rWjFXNTRjZlR4NmY5aGZyVTRURDVjTUF1R0VOYlZ4cHllaFRzRmF0NnhpRWowUVhaWE1xaWh1ZVVzYXM0NXFGblFuLVAwVzI3WUJwMC1kVzg1Zlh3cjFhcGNUdlVwOEJYUFZWczFQaFhsV0I2U2JSQmxlelZ2VWFIYWhnUkVLa25WMngxd0Z5YmNi?oc=5",
@@ -398,6 +710,46 @@
    "resumen": "De dónde venimos y hacia dónde vamos: un repaso para entender la historia del vals vienés, a un día del tradicional recital de la Filarmónica de Viena Las 20 historias más leídas de elDiario.es en 2026 Existen dos tipos…"
   },
   {
+   "titulo": "Longevidad funcional: el nuevo libro de Raúl Notario",
+   "fuente": "Sportlife Ibérica S.L",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcktmSjI1MGhPT2hUY05XWEVZT3plRzN3YU5JdDhFODdXQmdPTHRMelN3N1g5RGlQbUlVYWh1LXU4ckgtdXJWaDBZaURlRTctSUVPUm1PN19meFhsWS1xdHh5Zk5EMzhNQTBSQXJ6Z2RxeGh4RmFwZ3J5c0FTVnY2ZTkySHp2SmtkeWFvVzRzZTQxUkNpdk5xdXA5UGrSAaIBQVVfeXFMT21zUzRJMlhReUFXTjdudEsxeS1uVUJVVXAtTEt5ZThsdVRVNUJOQVJPMU5Eb3ZiU0lma1lXNmlydG44MDk2anFTZEpWdHNIdXBaWUJIYjVVV3pGaUI5bnhYcW9NZ2RaSGE0aWV0aUt4eGJseGdLNWVmUnRwV0hIbzlPSWt6T1RYTng5dkNXZlhSVWI4dEdkcXdkM0hWaHlIczFn?oc=5",
+   "fecha": "2026-12-30",
+   "categoria": "Novedades editoriales",
+   "resumen": ""
+  },
+  {
+   "titulo": "El enésimo charco de Houellebecq deja su nueva novela en el aire",
+   "fuente": "La Voz de Galicia",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTI0bFhDb21oMVFZaFY5YWxRdVliM3lxNGYxOF91bUlsLWtjODlMX1gyU2t4OFppYUN4aTVtLVd2LXBhc3lJZDFzMTIzWV9CM09wamlfdUlhRHg1ZTZDSTE4Rlg2UnpBM3hBb3FidmEzTHJBcnBnN0pzSmRXQl9DekR0T0g0TXl6WnJ5eFNWZXBZVGtRcFBCQ2NLRldJb21COHRpbUJnNHpOWGNTLTVVUmlfOHRWWDhmc2taSjVsb29NOUpQMzRB0gHjAUFVX3lxTE1pejFpZjc0NGdMd1Q1QkdJWWxLX01GRWtmNnBVcVpMem5SM0pjTjR6aFBETGFzUG1XVkhTd1JQNlloaTQtS3RTNDV1dTFiY1d1UmRMU0lrT3VSMTJEcmpWenpJNktKUW9nLS1GWlpXQ0RGOE0yZmdtek4tbzFSWHl3QVJMNWVzNFd0VmtUQTVOVjNGQTlkcHBUVVg2Q0tjdVpKMmNaQkhIM1p3YWZqbDN4MnRnSkNLZW9Ic2VpVDRXd3NrZGZVOXhwTlR1enE1WjVSS2x4dU53ekZfMmZlTmhDWHNv?oc=5",
+   "fecha": "2026-12-30",
+   "categoria": "Novedades editoriales",
+   "resumen": ""
+  },
+  {
+   "titulo": "La entrevista es del entrevistado",
+   "fuente": "Babelia (El País)",
+   "url": "https://elpais.com/babelia/2026-12-30/la-entrevista-es-del-entrevistado.html",
+   "fecha": "2026-12-30",
+   "categoria": "Noticias",
+   "resumen": "Se debería considerar siempre la conveniencia de pasar al personaje la transcripción, para que pueda corregir los errores"
+  },
+  {
+   "titulo": "Maia, memorias de una mustang marismeña",
+   "fuente": "Librotea (elDiario.es)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UMzZCMGtfUE40cXRMTzlvMS1ENWx3SjVvS2ZzR05WcURFX3h2VjZvQ3BTSjV2eUdTbVQtOXJ1aVFjcjRUcnZQQlhLTkQyUThPLVFKZ29HRk1KUEZfcV9tajdQS0NvVTE4SlBNV0FPcFR6R1d6bE9iczBMdEF3dUU?oc=5",
+   "fecha": "2026-12-30",
+   "categoria": "Noticias",
+   "resumen": ""
+  },
+  {
+   "titulo": "10 libros clásicos para empezar el año recomendados por grandes escritores y escritoras",
+   "fuente": "Librotea (elDiario.es)",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObXJvRmNyQU54cUxzakt6NmRmLTZOa3F2SWdIMFpXUEppTWFLa1RzQ2N4QlRjQWhhWng0TGJQX2gyVUlRamN3Z19XdnRFVTJtVkZKeWdwOURmRWpsaXRDZ0NST2U3Y0pZaGZqbTJtcGsxLU8xYkExOXlzSVBMOEZhejN0WjVrUG9GZmFaNEd3S0dheW1Ed3k2OXg5VC1tZm1oN0dOdE9hVTBBQQ?oc=5",
+   "fecha": "2026-12-30",
+   "categoria": "Noticias",
+   "resumen": ""
+  },
+  {
    "titulo": "Junts denuncia la inexistencia de expediente administrativo para otorgar la residencia literaria Narrar Barcelona",
    "fuente": "La Vanguardia Cultura",
    "url": "https://www.lavanguardia.com/cultura/20261230/11719747/junts-denuncia-inexistencia-expediente-administrativo-otorgar-beca-narrar-barcelona.html",
@@ -420,22 +772,6 @@
    "fecha": "2026-12-30",
    "categoria": "Premios",
    "resumen": "El actor y productor estadounidense, ganador de dos premios Oscar, repasa su aventurera vida a los 82 años"
-  },
-  {
-   "titulo": "Longevidad funcional: el nuevo libro de Raúl Notario",
-   "fuente": "Sportlife Ibérica S.L",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcktmSjI1MGhPT2hUY05XWEVZT3plRzN3YU5JdDhFODdXQmdPTHRMelN3N1g5RGlQbUlVYWh1LXU4ckgtdXJWaDBZaURlRTctSUVPUm1PN19meFhsWS1xdHh5Zk5EMzhNQTBSQXJ6Z2RxeGh4RmFwZ3J5c0FTVnY2ZTkySHp2SmtkeWFvVzRzZTQxUkNpdk5xdXA5UGrSAaIBQVVfeXFMT21zUzRJMlhReUFXTjdudEsxeS1uVUJVVXAtTEt5ZThsdVRVNUJOQVJPMU5Eb3ZiU0lma1lXNmlydG44MDk2anFTZEpWdHNIdXBaWUJIYjVVV3pGaUI5bnhYcW9NZ2RaSGE0aWV0aUt4eGJseGdLNWVmUnRwV0hIbzlPSWt6T1RYTng5dkNXZlhSVWI4dEdkcXdkM0hWaHlIczFn?oc=5",
-   "fecha": "2026-12-30",
-   "categoria": "Novedades editoriales",
-   "resumen": ""
-  },
-  {
-   "titulo": "El enésimo charco de Houellebecq deja su nueva novela en el aire",
-   "fuente": "La Voz de Galicia",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTI0bFhDb21oMVFZaFY5YWxRdVliM3lxNGYxOF91bUlsLWtjODlMX1gyU2t4OFppYUN4aTVtLVd2LXBhc3lJZDFzMTIzWV9CM09wamlfdUlhRHg1ZTZDSTE4Rlg2UnpBM3hBb3FidmEzTHJBcnBnN0pzSmRXQl9DekR0T0g0TXl6WnJ5eFNWZXBZVGtRcFBCQ2NLRldJb21COHRpbUJnNHpOWGNTLTVVUmlfOHRWWDhmc2taSjVsb29NOUpQMzRB0gHjAUFVX3lxTE1pejFpZjc0NGdMd1Q1QkdJWWxLX01GRWtmNnBVcVpMem5SM0pjTjR6aFBETGFzUG1XVkhTd1JQNlloaTQtS3RTNDV1dTFiY1d1UmRMU0lrT3VSMTJEcmpWenpJNktKUW9nLS1GWlpXQ0RGOE0yZmdtek4tbzFSWHl3QVJMNWVzNFd0VmtUQTVOVjNGQTlkcHBUVVg2Q0tjdVpKMmNaQkhIM1p3YWZqbDN4MnRnSkNLZW9Ic2VpVDRXd3NrZGZVOXhwTlR1enE1WjVSS2x4dU53ekZfMmZlTmhDWHNv?oc=5",
-   "fecha": "2026-12-30",
-   "categoria": "Novedades editoriales",
-   "resumen": ""
   },
   {
    "titulo": "31 de diciembre de 1936: Las doce uvas de Pestaña",
@@ -534,22 +870,6 @@
    "resumen": "La conmemoración del centenario del nacimiento de Luis Martín-Santos (1924-1964), uno de los novelistas españoles más geniales de la segunda mitad del siglo XX, autor de un relato como Tiempo de silencio, que rompió…"
   },
   {
-   "titulo": "‘Atenas y Esparta’, dos modelos intemporales",
-   "fuente": "Babelia (El País)",
-   "url": "https://elpais.com/babelia/2026-12-29/atenas-y-esparta-dos-modelos-intemporales.html",
-   "fecha": "2026-12-29",
-   "categoria": "Noticias",
-   "resumen": "La cultura y sobre todo la política vertebran el relato de Adrian Goldsworthy sobre cómo ambos pueblos se disputaron la hegemonía con dos sistemas antagónicos"
-  },
-  {
-   "titulo": "‘¿Se dice así?’, una novela sobre el lenguaje, la escritura y el erotismo como forma de comunión",
-   "fuente": "Babelia (El País)",
-   "url": "https://elpais.com/babelia/2026-12-29/se-dice-asi-una-novela-sobre-el-lenguaje-la-escritura-y-el-erotismo-como-forma-de-comunion.html",
-   "fecha": "2026-12-29",
-   "categoria": "Noticias",
-   "resumen": "La novela de Leila Sucari, en principio fragmentaria por elección, se va concretando y adquiere al final intensidad y altura"
-  },
-  {
    "titulo": "Letizia en San Sebastián y los discursos de Navidad",
    "fuente": "Todoliteratura",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ1gtdXRFMkc3d214ZHJwMUxTTHZuS1VDUmt5RjVxb3h0MlN2WWZCMlFldDN1MVN5WV9HLTZtcVhWUER2Y2dkaVRSbjdqVnRzYjNSNXJGeV8zSjdTS3JfZkNINzNrZE9saVYxeW5jUE9vNWt1MG5zTnlhckkzejFRUnNfM3JjUQ?oc=5",
@@ -590,14 +910,6 @@
    "resumen": "Hemos tenido un adelanto electoral, una rebelión social por la vivienda, la publicación de la exclusiva sobre Julio Iglesias, dos gravísimos accidentes ferroviarios o potentes herramientas de periodismo de datos para…"
   },
   {
-   "titulo": "Ramón Andrés: “Estamos muy imbuidos de nosotros mismos, no pinta muy bien”",
-   "fuente": "La Vanguardia Cultura",
-   "url": "https://www.lavanguardia.com/cultura/20261229/11681070/ramon-andres-imbuidos-pinta.html",
-   "fecha": "2026-12-29",
-   "categoria": "Noticias",
-   "resumen": "El ensayista viaja al barroco en 'Tiempo y caída' para prevenir con poesía los males que acechan al presente"
-  },
-  {
    "titulo": "George Orwell revela su faceta menos conocida en nuevo libro de Ediciones UACh",
    "fuente": "Universidad Austral de Chile",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTFhlZzVjVVFNay1qeE4xRS05UE5jYkYtdFJGZ0ZHZXhOSWpUSVFkTTZzWERTVnNwdmNlSlpEQy1VTDVkc3RWT2VCajRISTRFdmZ4MVZsNDN0UHZqYlkybWxHUzZSdVBhLU4ySTMtLUZ4NmIzWkFGckVuNlVYaUFGZlkxM01GWWlmNFdNbDhsLXBzWWZoSW5CT1Y1V2pwU1NNNGQyNg?oc=5",
@@ -630,12 +942,28 @@
    "resumen": ""
   },
   {
-   "titulo": "Paterna de Rivera lanza la tercera edición del libro de su cantaor Rufino, que antes de flamenco es poeta",
-   "fuente": "lavozdelsur.es",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN0h5MERRWk9nNWJtcFlyMUdrWVJxSDVYWl9BNXJSUUxBQm9ueldzUkowUVU5aXBQejZ2Q3owWWVZVHRKUlM3d1pRSUs1OGhVQnh4cDlsYXZuMWt1cDcyQ1laRkhJLXY2cE9tSG4yMDFvU0dMcjh6R2pxbVBabThsZjBaSHJJdHVOX25aOXk0NlY3ZWlkLWFoWUdqZTBLVEtiZDNvOVVfWnBIeEtMei1kc1lsNy1qVFlNQ1poQUw0ZWNjQThsMndCQktMUFc1Y3A4XzBuR0dvRFJXenFx?oc=5",
+   "titulo": "‘Atenas y Esparta’, dos modelos intemporales",
+   "fuente": "Babelia (El País)",
+   "url": "https://elpais.com/babelia/2026-12-29/atenas-y-esparta-dos-modelos-intemporales.html",
    "fecha": "2026-12-29",
-   "categoria": "Libros de música",
-   "resumen": ""
+   "categoria": "Noticias",
+   "resumen": "La cultura y sobre todo la política vertebran el relato de Adrian Goldsworthy sobre cómo ambos pueblos se disputaron la hegemonía con dos sistemas antagónicos"
+  },
+  {
+   "titulo": "‘¿Se dice así?’, una novela sobre el lenguaje, la escritura y el erotismo como forma de comunión",
+   "fuente": "Babelia (El País)",
+   "url": "https://elpais.com/babelia/2026-12-29/se-dice-asi-una-novela-sobre-el-lenguaje-la-escritura-y-el-erotismo-como-forma-de-comunion.html",
+   "fecha": "2026-12-29",
+   "categoria": "Noticias",
+   "resumen": "La novela de Leila Sucari, en principio fragmentaria por elección, se va concretando y adquiere al final intensidad y altura"
+  },
+  {
+   "titulo": "Ramón Andrés: “Estamos muy imbuidos de nosotros mismos, no pinta muy bien”",
+   "fuente": "La Vanguardia Cultura",
+   "url": "https://www.lavanguardia.com/cultura/20261229/11681070/ramon-andres-imbuidos-pinta.html",
+   "fecha": "2026-12-29",
+   "categoria": "Noticias",
+   "resumen": "El ensayista viaja al barroco en 'Tiempo y caída' para prevenir con poesía los males que acechan al presente"
   },
   {
    "titulo": "Feria del Libro de Navidad en calle Libreros: hasta el 10E",
@@ -742,14 +1070,6 @@
    "resumen": "Esta edición ilustrada reúne la práctica totalidad de los fragmentos conservados de Safo, una de las voces más fascinantes y enigmáticas de la poesía universal. Con traducción y edición de Dalia Alonso y prólogo de Luna…"
   },
   {
-   "titulo": "‘Munda’, Juan Cárdenas se descodifica y recodifica en una fabulosa novela",
-   "fuente": "Babelia (El País)",
-   "url": "https://elpais.com/babelia/2026-12-28/munda-juan-cardenas-se-descodifica-y-reorganiza-en-una-fabulosa-novela.html",
-   "fecha": "2026-12-28",
-   "categoria": "Noticias",
-   "resumen": "El planteamiento tiene algo de juego formal y, sobre todo, mucho de ceremonia transformativa en la que un desorden inesperado del cuerpo provoca otro desorden, el del discurso"
-  },
-  {
    "titulo": "Los libros más esperados de enero de 2027: las novedades literarias para empezar el año",
    "fuente": "Librotea (elDiario.es)",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOE9Ud0pXLVB6NnJnM1FRUWhDNkNwNXFTVnlTNFRhRTQ3Ty1nR2gyX3AzVVVrUFAxMWstT3c4VUpiRlJ1LUFDTFNqakV5OTRqMnlDRFZqYlRsUGtpb3IyR2Y0aGItWENZSGk0bnFkbUtSXzZTLWhSNUVoenJNU2ZWdmFtSndDR3BoT1o2SGNPOXdqR0JoYWN3a0JHdEItZDhBb0t3?oc=5",
@@ -798,33 +1118,9 @@
    "resumen": "Oriol Paulo cuenta las claves de su nueva película. Un thriller lleno de giros que protagonizan Eduard Fernández, Mario Casas y Blanca Suárez, y que ha comenzado como una de las más vistas de la plataforma Nanni…"
   },
   {
-   "titulo": "María Fernanda Ampuero: “Llevo 21 años en España y es la primera vez que tengo miedo”",
-   "fuente": "La Vanguardia Cultura",
-   "url": "https://www.lavanguardia.com/cultura/20261228/11712875/maria-fernanda-ampuero-la-puerta-de-no-retorno-esclavitud-migracion-espana-miedo.html",
-   "fecha": "2026-12-28",
-   "categoria": "Noticias",
-   "resumen": "La escritora reflexiona sobre migración y esclavitud en su libro 'La puerta de no retorno', ilustrado por Lynn Atieno"
-  },
-  {
-   "titulo": "Alba Muñoz: “Me encantaría poder decir que no quiero ser madre sin dar explicaciones”",
-   "fuente": "La Vanguardia Cultura",
-   "url": "https://www.lavanguardia.com/cultura/20261228/11717696/alba-munoz-puerta-fuego-decir-no-quiero-ser-madre-sin-dar-explicaciones.html",
-   "fecha": "2026-12-28",
-   "categoria": "Novedades editoriales",
-   "resumen": "La escritora publica 'La puerta de fuego', un ensayo breve sobre la no maternidad como decisión compleja y, a la vez, como una forma de supervivencia frente a la precariedad"
-  },
-  {
    "titulo": "Las diez novedades literarias imprescindibles que llegarán en 2027, con una sorpresa final",
    "fuente": "El Debate",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUzJvcUJ5TkFobHEzWmx5MWpjV0U3Q0tCOGh0YnE5NzR1WVJQOG5uQkZBdnF4QnRkYnZRb2pHM1JvQnMwTTlpaDB6aGdhU3JMM3hqRVljMl81Q0drblFxQkdWeXdBbUJrbHFFVjFid2lMbXpGUm5JdnA0ZXRxTXFuWXljNVhza0RkTFp3dkxzNDVsWGhHS2FVeWpXU09ncE1vczM5TFBOeGMtbHQtVzJmWEJKa01zbXN1TllzZUtZelVsUdIBxwFBVV95cUxQbzFvaXpqVjE2ekR4Tk50ZC1QSEwxTVNmV1FaY1RTeXJ5cC16Y002US04VDNnV1draEdZRWl6cGhEbzRnY05yX3NJNm9MQU00RkRfV1BlZnpGU3drZ3VJay1odGNHSVlzNng1Q1NFanhQdEE3UlJqdno1SDg2WDAwTWN3TGtTUWVtVWNBZ0c1MWF2RFJBU1A4OXUydUlHMnJ2ZE43anpadWxHUlEtTTZkR3NtdmVrdlhiRVVDRnJnb2RXZm1jNzhV?oc=5",
-   "fecha": "2026-12-28",
-   "categoria": "Novedades editoriales",
-   "resumen": ""
-  },
-  {
-   "titulo": "Fernando Aramburu imagina qué sucede después de la muerte en su nueva novela, ambientada en el cementerio de la Almudena",
-   "fuente": "El Placer de la Lectura",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNeWNqMDFCZWRLQXJ5WGZWTklSVllVMW1fQTU2VnJMSVV5VWZmUkUyc1lOdlNIT0R1dms3OGNtZEpwT3pfaElQcmJsS21aSjBWNDJhRUZRc3dnQl9MNXhXM2UyRkxBTHoyS1h5cDJkOHFucENBRTlJc2tqV2FhMENzYk9RUWVRMUNhNlBCN0tTUktaYlVSSi1BY3ZaOG1LVnJHdENpRTZGOWlIb0FhS1BJeGlGdnQzWF9kbGNlUHMteWhkcFZhem1ndXJlNHgxMnh4dmY1MUY3TkFBYVF4T000Zm41Z1NwelVYTXN1NDEwUGRuYlF2S1lR?oc=5",
    "fecha": "2026-12-28",
    "categoria": "Novedades editoriales",
    "resumen": ""
@@ -846,308 +1142,12 @@
    "resumen": ""
   },
   {
-   "titulo": "Iker Pedrosa: «La poesía es intuitiva. La novela, tiempo. El relato, puntería. El aforismo, filo»",
-   "fuente": "Donostitik.com",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcXhZV1JmbGN4STBKeVJNdjZHYXJZY0g2OThMV2k5Ml9SWTZUM0xkVjlYYjVreXMxYy1jUy1UZEtjVzMwMGRrdU84NmVMQUs1Z09KRGV5THlVWDczNEEwN2ZncVVIZ2xIdVNHS0VlZmV6YnlRSzQ1d3lYYktMRlAxcm1obHl0R18wLURHWjUtYWRMT2RGb2pFalBnU0tadDNTUkJkeVBESFNEOTlRQ3NpMTd6V3FOS3M?oc=5",
-   "fecha": "2026-12-28",
-   "categoria": "Premios",
-   "resumen": ""
-  },
-  {
-   "titulo": "RDEsc: Rock, democracia y tecnología, dos libros reconstruyen cómo cambió la música argentina entre 1983 y 1988",
-   "fuente": "Perfil",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOEpGWklPaWJOU3RhS1A0SjNPdHRXWXZ3VndBR0NJdV9Ed2dOcUJEZ3dlSEZhanhnUHpHdkxOT0tqbThzRDJwYUlGRGdpUEwyMHExUS1pNzRqVjFmYTVPWVhCWk1pa3ZMRXowbGJ6WHRnOVFaQzUwcHdNTUZxVUVhTDFNVHhSendXTWJFbUxJZkdqS2h3OVFBMm93RFY1bU8tYzFYQzhldG5KVFVGRFhzRGtpSUdlTS03MG1XblFWZHVlQU5SX2NFUkhBM0NrOE5WT0QyTl9uQ1ppa2hPcGhULU9qTEtjMFhjZ3ZR?oc=5",
-   "fecha": "2026-12-28",
-   "categoria": "Libros de música",
-   "resumen": ""
-  },
-  {
    "titulo": "El mercado de los pedacitos de santo",
    "fuente": "Jot Down",
    "url": "https://www.jotdown.es/2026/12/el-mercado-de-los-pedacitos-de-santo/",
    "fecha": "2026-12-28",
    "categoria": "Noticias",
    "resumen": "En la décima novela de la sexta jornada del Decamerón, un fraile llamado Cipolla anuncia a los habitantes de una localidad toscana que, al término del sermón que tiene previsto pronunciar aquella tarde, les mostrará una…"
-  },
-  {
-   "titulo": "Los cuentos del erizo",
-   "fuente": "Librotea (elDiario.es)",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yVDh0eWUzM2VqNzRwRl92X3Q1WUlxR3UtN00zT2NaZlpCS3RnbEUtUnlLRHlpa0p2RWg2MEY0UnFWaUFLSGZNRzFGenl0ZjVuc0wzX2lLTi04enI3clFwdVJoZHZLXzZCbXhB?oc=5",
-   "fecha": "2026-12-28",
-   "categoria": "Noticias",
-   "resumen": ""
-  },
-  {
-   "titulo": "Lo nuevo de Murakami, Cristina Morales o Maggie O'Farrell serán las novedades editoriales a principios de 2027",
-   "fuente": "El Debate",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaTNmN0tFcGhJMUNhSTFqcDJITkU2OGZmUWwxTEI3N0laby1LbGpySHUzNVk3M1pFWUpnbHVXUmhvaWhrTUYtOHdBa2s5QWFreXBCWHlkZTQ3Rm1mUGJ5bTNTd3QyQi1rcUN2dUw4TUt1TnVzVXRaMHVxaWVTNDY3VDNFNkpzcHdLcTZwQ3FseTM2WWw0Y0JEYjB2LWpheFIteGlxaUxPeDRHWmFhNV9hUzFaTDVyNGQ3a0MycFJ1SDZOWG5nb3FKNUVjdTE1ZHZSQlE5WmRSQnViTnMz0gHiAUFVX3lxTE9UTGtkU3pHZEVmeUNYWUVGZTQ2a0tmZUFESURKdzdOMDBLcGoxTkhScUNrZWV4UFZfbExwUW9WQ0RXN2tlUTFRQVFRR3YyWDdhdnRBVGtFbXkwYnlkZHk1bE9XOUNOTzZwdWQxazBMR0l6TWs4b3N4SnZfMkRUM0tjUjFSNVVpZkVxclRfRmxTTlJSTWJBSlRKTXZIQmJaY0VaYzhRQTliT1I5TXFsR1dwY3NnYTlQMFcyNDJpbVJOMThHeVc5b1dxVTdDZVFfbzItbnZ2SzRwMzRrbDBEYWNmU3c?oc=5",
-   "fecha": "2026-12-28",
-   "categoria": "Novedades editoriales",
-   "resumen": ""
-  },
-  {
-   "titulo": "29 de diciembre de 1936: La estrella de Largo Caballero",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/29-de-diciembre-de-1936-la-estrella-de-largo-caballero/",
-   "fecha": "2026-12-28",
-   "categoria": "Noticias",
-   "resumen": "Para conmemorar el 90º aniversario de la Guerra Civil, José Ángel Mañas recrea en Zenda, día por día en esta sección, lo que aconteció en 1936, quizá el año más trascendental de toda la historia reciente de España. La…"
-  },
-  {
-   "titulo": "¿Qué nos hace ser quienes somos?, encontrándonos a nosotros mismos",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/que-nos-hace-ser-quienes-somos-encontrandonos-a-nosotros-mismos/",
-   "fecha": "2026-12-28",
-   "categoria": "Noticias",
-   "resumen": "La pregunta por quiénes somos es una de las más antiguas de la filosofía, y, como tal, ha recibido multitud de respuestas. Sin embargo, estas suelen ofrecerse desde perspectivas aisladas. Podemos interrogarnos por…"
-  },
-  {
-   "titulo": "Como aquel año que fue",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/como-aquel-ano-que-fue/",
-   "fecha": "2026-12-28",
-   "categoria": "Noticias",
-   "resumen": "De niños los años nos parecían eternos. Cabían tantas cosas entre una Nochevieja y la siguiente que casi se nos hacía imposible reconocernos en el zagal que había presenciado las campanadas doce meses antes. No…"
-  },
-  {
-   "titulo": "Gabi Martínez: “Cada vez parece más difícil que personas de ámbitos diferentes defiendan una causa común”",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/gabi-martinez-cada-vez-parece-mas-dificil-que-personas-de-ambitos-diferentes-defiendan-una-causa-comun/",
-   "fecha": "2026-12-28",
-   "categoria": "Noticias",
-   "resumen": "El escritor y periodista Gabi Martínez abandona momentáneamente la liternatura, género bajo el que lleva tiempo enmarcando su trabajo, para entregar a los lectores una novela que, además de advertir sobre el precipicio…"
-  },
-  {
-   "titulo": "Una de vampiros",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/una-de-vampiros/",
-   "fecha": "2026-12-28",
-   "categoria": "Noticias",
-   "resumen": "La entrada Una de vampiros aparece primero en Zenda ."
-  },
-  {
-   "titulo": "Mi memorabilia también se juega",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/mi-memorabilia-tambien-se-juega/",
-   "fecha": "2026-12-28",
-   "categoria": "Noticias",
-   "resumen": "También lo son los cómics. Poco escribo por aquí sobre cómics con lo que significan para mí. Los colecciono. Los busco. Los leo. Los atesoro. Los sueño. Los veo cuando trabajo. Siempre a mi lado, o cerca de mí. Cuando…"
-  },
-  {
-   "titulo": "Hilar palabras para tejer libros",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/hilar-palabras-para-tejer-libros/",
-   "fecha": "2026-12-28",
-   "categoria": "Noticias",
-   "resumen": "Este ensayo explora el papel de las mujeres y las divinidades femeninas en la historia y la mitología nórdicas. Desde las figuras prehistóricas hasta las valquirias, las nornas y diosas como Freyja o Frigg, la autora…"
-  },
-  {
-   "titulo": "Zenda recomienda: Munda, de Juan Cárdenas",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/zenda-recomienda-munda-de-juan-cardenas/",
-   "fecha": "2026-12-28",
-   "categoria": "Noticias",
-   "resumen": "La propia editorial apunta, a propósito del libro: “La escritura de cualquier libro es un proceso en constante mutación que podría llegar a ser inacabable. Son infinitos los retoques y los añadidos, los flujos y los…"
-  },
-  {
-   "titulo": "Un salto hacia la luz desde las tinieblas del poder",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/un-salto-hacia-la-luz-desde-las-tinieblas-del-poder/",
-   "fecha": "2026-12-28",
-   "categoria": "Noticias",
-   "resumen": "Una cita del eslavo Maksim Gorki (“Las personas son troncos, raíces, piedras, te tropiezas con ellas y a veces te dañan”) encabeza una historiografía que nos deja con ganas de más. Punto de partida hacia la evolución de…"
-  },
-  {
-   "titulo": "Infancia, Adolescencia, Juventud, de Lev Tolstói",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/infancia-adolescencia-juventud-de-lev-tolstoi/",
-   "fecha": "2026-12-28",
-   "categoria": "Novedades editoriales",
-   "resumen": "Mucho antes de publicar sus monumentales obras maestras, el joven Tolstói inició su trayectoria literaria con este ambicioso tríptico novelístico. Tres piezas en las que elaboraba en clave de ficción su propia biografía…"
-  },
-  {
-   "titulo": "5 poemas de De un tiempo, en algún lugar, de Sebastián Candado",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/5-poemas-de-de-un-tiempo-en-algun-lugar-de-sebastian-candado/",
-   "fecha": "2026-12-28",
-   "categoria": "Noticias",
-   "resumen": "Este libro reúne una poesía íntima, honesta y comprometida del “poeta oculto por más de cuarenta años” que, además, trabajó como doctor, siendo el médico que diagnosticó el cáncer a Camarón de la Isla. Sus versos…"
-  },
-  {
-   "titulo": "Diego Doncel gana por unanimidad el Premio Jaén de Novela 2026 con \"Largo das Almas\"",
-   "fuente": "Todoliteratura",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZVFQV2lZMWxyUGhoWm9vR1NzQjZEWENwUHN0MkNiTlppWUFYZlFSbkJIWHUtMnBUMGtlUVdhR2FGOWJrSDZfMktfM2licGZzN0xlX3BDSGJKeGdSbm9RM2diaUwtMVJQd0diTExZUUo0YmZMdng0M01DeEh2eWFQTXdEYS14bm5rekpHbmNkTjdVM3BjMFdfRXFFYm1PZklmQ19GbUJ3TkczbEtUNlBfanpHQXAyZW9xaEVIYXN2UmVCWDJjQmk3YjBzbmtPWmZ5WGVaNFVjbFVVQQ?oc=5",
-   "fecha": "2026-12-27",
-   "categoria": "Premios",
-   "resumen": ""
-  },
-  {
-   "titulo": "Irene Márquez, la dibujante que se obsesionó tanto que escribió 'La muerte de Irene Márquez'",
-   "fuente": "elDiario.es Cultura",
-   "url": "https://www.eldiario.es/cultura/comics/irene-marquez-dibujante-obsesiono-escribio-muerte-irene-marquez_1_13758637.html",
-   "fecha": "2026-12-27",
-   "categoria": "Premios",
-   "resumen": "La autora valdepeñera publica en El Jueves y ha conseguido algo muy difícil: ganar el Premio Nacional de Cómic con un obra de humor al límite ¿Qué me leo? - Los mejores cómics de 2026 Desde hace al menos dos…"
-  },
-  {
-   "titulo": "Repion: \"Si a Leiva no le dices que sonría en un photocall, a nosotras tampoco\"",
-   "fuente": "elDiario.es Cultura",
-   "url": "https://www.eldiario.es/cultura/musica/repion-si-leiva-no-le-dices-sonria-photocall_1_13757685.html",
-   "fecha": "2026-12-27",
-   "categoria": "Libros de música",
-   "resumen": "El grupo formado por las hermanas Teresa y Marina Iñesta se han convertido en uno de las bandas más codiciadas del momento. \"Somos músicos, no modelos\", defiende Por qué nos dan vergüenza ajena nuestros villancicos La…"
-  },
-  {
-   "titulo": "Las 27 novelas más esperadas de 2027: las novedades de Murakami, Dicker, Lemaitre, O'Farrell, De Vigan y una inédita de Arcos",
-   "fuente": "Vozpopuli",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbDN1X0xXMTZJZ2xvRFFIZWk4cFFlT2V2OEJMWDRXejNRSHRqRDFjRVlkajRTNGdGaWJiUkdMWnB0MkJsMHBTWmtBcDhXNFhDa2ZRMGNyWEVVLTdsM1ZudFBHbHVzWERqR3d6bV9vNWs1S1ZXQUk4M2VJT3RIbDU5czg4WmhaRlpGN0REWXc4Q2VKZEk1NHNSN3J6TFlhTHRwWkpwVkl6NTVPa3JUOU5jTEl1anFpaDExR1p4cFJmU19VQkhaOVQ1OWFFOXZJRzhRMG80UEVWaWYwcnR2bGwtVWJIcVBLV1lJejlpbk9xM3VaS2pqYW1ubnR30gH_AUFVX3lxTE5vS3BXU0tIYVBqUEw5UlFxalVOcUg1LWwzUDFoV05VWlpza2k4SGY3QXZLOHBLQWVEbTZLU3pTcllycmZna01LMC05Q3pscC1USGpiV3JvSng1SVhXb2doRExMeGhZb3pmMVoxdVlOUDZ2ckdlOWQzYlJEbnBlZ3U5SWc3Yy04US01c0pZQzJOWC1qc1d1ZDlLRHctelV6eXN2aXhRSkVMUF9TT3c1TlF0b0dNY0dCLUFEZnNhcUdTQmIxR0ZUVUlmYzJNdWpkUHljRTJ1akswTWVJeXFBaG85MHM3eWV5ZmZHS21vQ2x5OEE3UzJndTg1X1p6UlM2bw?oc=5",
-   "fecha": "2026-12-27",
-   "categoria": "Novedades editoriales",
-   "resumen": ""
-  },
-  {
-   "titulo": "Borges todoterreno: once libros publicados en 2026 lo vinculan con la política, El Eternauta y David Bowie",
-   "fuente": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUm14cGpseWNoMTFxQnFBYnMwZjNkUjdmMVdTRktEa2tHd1hOeDEyVmRtZ0hzbGd1Um9QSGpkNHNxbnFMRjBPODJHS3pXY1FuWjJGdmlqUnRDWTZlVmlUQTZ5TkgwaHNvcmQ2bmNtOXZmRXhNMk9qSDNyWTB4XzY4Y1NhRVUyc3dGaS02dmZsQjRwV0pqZklaQy04TlIxcHBCR04wWFdQbVBiUkdMOGxqQmVXQVFrZ2lnYk9IbHNKZ1lqT0FwbXdSWnllS3pVMjlhTzZ0b2hmY3JOM3FIZDVF0gH6AUFVX3lxTE9HWnB2N0N3dnRtdUMwV0JRTnRmSml4Xy0tcUVINEFQOXFSNUZFbm9DWmdVMU1KRlV6b0tOZkluX3Voc0xwVlZOZVVMQVVOS0dvQTFKcXZKSDY3ZGRLNEFaOHU3X3JtM2k5Y2JoRmFTS21hRm15c1hibUtKTnowYk9PN25pSFRGX1dUV3dpR2dVSV81ZEtoOUxmNHlFSG5ZWEdVNUEyQXQzUk5wa2UzcmRnUWp2cnU3RE1TU1RCb09sRU9aQUdMSzVtRUwzaHNPa1NPVFNKUGR4bEQ0YTlYM05lVmF6MWV1SVczbDFtOFVjWFM1Z04yRXJ2a1E?oc=5",
-   "fecha": "2026-12-27",
-   "categoria": "Libros de música",
-   "resumen": ""
-  },
-  {
-   "titulo": "Carmen Conde: trayectoria, obras y reconocimientos",
-   "fuente": "Todoliteratura",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU01PSDBQQll6NDhqdnFITTNaeGhFbDVoX3MxbC1BaThnY2kwYmlJY2VlcUxBZlVwc3ZyMEkybUFfUUl0UWFCSGIyQU13TlNUUWt1QU9GMnVPMW1fZXVlalBaRzBzcWF1cjhsSl9RZnZpRXBPY0ZmN2syU1RyUkprTEFnR3IwYW15Q09tV2tiM1FrTUV4cVRBel9yd0V3MTB2ZkRNbHJudjByQnBjSFRHUXVrSTdFVFBrM25DU1lvQm9idE50eEhreDkzbG1Vd09zYW84?oc=5",
-   "fecha": "2026-12-27",
-   "categoria": "Noticias",
-   "resumen": ""
-  },
-  {
-   "titulo": "Blas de Lezo: trayectoria y obras sobre el marino",
-   "fuente": "Todoliteratura",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRTNZN2VhZWFtT2k4UnNJdUF2el9TUmxnTlAwRHhGU1FvZTZWQnpKdFBUeDJMNklYcmtwU2pyMk1sOEEtMGxLbENLdHNtYTVZUTR5Mm10bkdfQ0hRaDlxRWw4ZG1pX0FoNnRfdEJFU3JMN2tnV0dIX2Z3aXFMY2hlNXdveWNBVlV1Zm1ham0wcnMzSm15VHNfSklZakhieHdoSUgxVmpjb0V2U0VOQ3kwRklXMjJBMkxNYXhvZFRiN3hEXzNFNXBFVm4xanRwWDkzaUhMbldZZWVaYkp6bUhkMnotRTZYWVJFM0V0eWtCTVdzcnhZSm8xajlQd2NYU2JsS0pWV2Y3ZTBueDdkcGFCbXBGUm94dw?oc=5",
-   "fecha": "2026-12-27",
-   "categoria": "Noticias",
-   "resumen": ""
-  },
-  {
-   "titulo": "Novedades literarias del 2027: Woody Allen, Maggie O'Farrell, Han Kang, Javier Cercas, Luis Mateo Díez o David Trueba",
-   "fuente": "La Voz de Galicia",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNlhqcTNQVHE3Q3JzRHY1QndQS3ZQZkRnbG9fV2l5X0tzQTNfemJfZ2Z2QnJRSUFhX0RUMW15Y0dzOWpfSnp5VWtsWWtGcTQtS3Zxbm8zQkp0X3JxN1BIZ3dybHZZbHcySk1yQ3g0dG1mR0Y3NE9DTkNZak1kaWNQd3M2Z09xc244Q1JKMG1oTUZQNURxMHFoMWFuVmhzTzctTFVSOVdIMzJDOHhjN3c0a0x5MXVnYVkzOGs5MnYwNmJoNzMzdGxUSktVdjBkV1hVcWl1aU92ZUpJTzFQREJvSnBOTG9RVHhwbFV3WllRbWhqQ18wdkZ4MkwtTVFsdzZXZGNGX0cySkJPUElNR2lpWHktd1Y?oc=5",
-   "fecha": "2026-12-27",
-   "categoria": "Novedades editoriales",
-   "resumen": ""
-  },
-  {
-   "titulo": "Los autores que batallarán por el lector en 2027",
-   "fuente": "El Correo",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd2Q2S0RlU0tHUzVZd2pZQXE3SUN4SnR2X2FGc2dYNXVVdkFpRE9XaWFfTWI5TkV4TlozeW9pZE5jNnNRQTlzTXpkc2gwak44SmtXeXVlUG12d25nUDljZk45N1BYR0hKWVZsRW85aDRMWEg1X21iYzNpREhDQWxVSTZSMmVQaTc3Umw2X001ekhpckRWNUtRckJ0RGvSAaIBQVVfeXFMT01tMmRZZUFJYllTdEVVWGgzdGJCQlZFTHpibHNLZU1EdWtMRF9LYkdYT2l1SmF6Tm9WRml4TjIyQ1drd1lTbDBOeEltNC1SSnZzWk4wa3JKWUpoTi0xVWkzSlNGSXhDQUZ0VEJSdnk3MXlCZXZpTkpUMC1zdENFQTk0RzN2N1FRWHhJeTg2QVhPd2plMzNTbDJGX3VkN3lNcURR?oc=5",
-   "fecha": "2026-12-27",
-   "categoria": "Novedades editoriales",
-   "resumen": ""
-  },
-  {
-   "titulo": "Malena Gracia tras 'Supervivientes': su vuelta a la música, sus problemas de salud y las memorias que prepara",
-   "fuente": "Cotilleo",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS0lqMHEta0poVDctRWVBOEFHWGg0bEJEbVlkMjVjd3h5VWtDM1RVOWROUzJ0R3hJemd4Vi1RZ2ZoS3FuS0tzOWJnd1ZsN0YzTmhBSEQxS3dZRmNFbnQycEdyMmdWY2o3WXhXWEdoR2d1ck9kVlFFUDh4eU9qQk1mczZZWGF4QQ?oc=5",
-   "fecha": "2026-12-27",
-   "categoria": "Libros de música",
-   "resumen": ""
-  },
-  {
-   "titulo": "28 de diciembre de 1936: Muere John Cornford",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/28-de-diciembre-de-1936-muere-john-cornford/",
-   "fecha": "2026-12-27",
-   "categoria": "Noticias",
-   "resumen": "Para conmemorar el 90º aniversario de la Guerra Civil, José Ángel Mañas recrea en Zenda, día por día en esta sección, lo que aconteció en 1936, quizá el año más trascendental de toda la historia reciente de España. La…"
-  },
-  {
-   "titulo": "Ha nacido Kixmi",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/ha-nacido-kixmi/",
-   "fecha": "2026-12-27",
-   "categoria": "Noticias",
-   "resumen": "Los gentiles, aquellos seres gigantes de la mitología vasca, herreros, carboneros, agricultores, vieron una gran nube luminosa. El más anciano gritó un anuncio terrible: “¡Ha nacido Kixmi! Nuestra era ha terminado”. Los…"
-  },
-  {
-   "titulo": "Y los bárbaros galopan saqueando el Imperio",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/y-los-barbaros-galopan-saqueando-el-imperio/",
-   "fecha": "2026-12-27",
-   "categoria": "Premios",
-   "resumen": "En el año 2023, el escritor y funcionario canario José Zoilo Hernández (Tenerife, 1977) fue galardonado con el Premio EDHASA de Narrativas Históricas, en su séptima edición, por su novela La frontera de piedra. En ella…"
-  },
-  {
-   "titulo": "27 de diciembre de 1936: Mola se hace eco de lo que pasa en Madrid",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/27-de-diciembre-de-1936-mola-se-hace-eco-de-lo-que-pasa-en-madrid/",
-   "fecha": "2026-12-27",
-   "categoria": "Noticias",
-   "resumen": "Para conmemorar el 90º aniversario de la Guerra Civil, José Ángel Mañas recrea en Zenda, día por día en esta sección, lo que aconteció en 1936, quizá el año más trascendental de toda la historia reciente de España La…"
-  },
-  {
-   "titulo": "La semana en Zenda, en 10 tuits",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/la-semana-en-zenda-en-10-tuits-diciembre-2026-4/",
-   "fecha": "2026-12-27",
-   "categoria": "Noticias",
-   "resumen": "El último domingo de este 2026 ya está aquí. En Zenda hacemos acopio de las aventuras libreras de esta última semana, la última completa antes de dar la bienvenida a un nuevo año lleno de nuevas promesas. Como cada…"
-  },
-  {
-   "titulo": "El milagro de San Genaro, de Sándor Márai",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/el-milagro-de-san-genaro-de-sandor-marai/",
-   "fecha": "2026-12-27",
-   "categoria": "Noticias",
-   "resumen": "Ambientada en la Nápoles de posguerra, narra la llegada de una pareja de refugiados de Europa Oriental cuya misteriosa historia desemboca en una muerte rodeada de interrogantes. Una reflexión sobre la soledad, la fe y…"
-  },
-  {
-   "titulo": "5 poemas de Lucrecia, de Rodrigo García Marina",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/5-poemas-de-lucrecia-de-rodrigo-garcia-marina/",
-   "fecha": "2026-12-27",
-   "categoria": "Noticias",
-   "resumen": "En este libro el autor construye un universo poético barroco y perturbador en el que la belleza convive con el horror, la ternura con la crueldad y el deseo con la violencia. Un poemario que explora los rincones más…"
-  },
-  {
-   "titulo": "Una novela caleidoscópica",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/una-novela-caleidoscopica/",
-   "fecha": "2026-12-27",
-   "categoria": "Noticias",
-   "resumen": "Cuatro generaciones de mujeres construyen un relato sobre la desigualdad, la violencia, los prejuicios de género y el deseo de libertad. A través de sus experiencias, la novela explora la amistad, la memoria y los…"
-  },
-  {
-   "titulo": "Zenda recomienda: Los fuegos de Diciembre, de Brandon Sanderson",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/zenda-recomienda-los-fuegos-de-diciembre-de-brandon-sanderson/",
-   "fecha": "2026-12-27",
-   "categoria": "Noticias",
-   "resumen": "La editorial apunta, acerca del libro: “En una tierra olvidada, sustentada por coloridos ríos de sangre demoníaca, nació una niña en la última y fría hora del último y frío día del último y frío mes. La llamaremos…"
-  },
-  {
-   "titulo": "Geneviève Bujold, la que luchó contra Hollywood y Hollywood ganó",
-   "fuente": "Zenda",
-   "url": "https://www.zendalibros.com/genevieve-bujold-la-que-lucho-contra-hollywood-y-hollywood-gano/",
-   "fecha": "2026-12-27",
-   "categoria": "Noticias",
-   "resumen": "La primera de aquellas tres capitulaciones fue cuando la Universal la llevó a un proceso que la actriz perdió. Todavía es ahora, casi setenta años después, cuando aquel litigio consta en los anales. De cara a los…"
-  },
-  {
-   "titulo": "El nuevo canon del Reina Sofía: 40 obras para los 40 años del museo",
-   "fuente": "Babelia (El País)",
-   "url": "https://elpais.com/babelia/2026-12-26/el-nuevo-canon-del-reina-sofia-40-obras-para-los-40-anos-del-museo.html",
-   "fecha": "2026-12-26",
-   "categoria": "Noticias",
-   "resumen": "Del ‘Guernica’ a Nan Goldin, artistas, cineastas, comisarios e historiadores del arte nacidos después de su inauguración escogen sus obras favoritas de la colección del museo, que este año ha celebrado su 40º…"
-  },
-  {
-   "titulo": "Los siete libros de la semana: una novela odiada por los nazis y dos museos inventados, la pinacoteca ideal de Rafael Argullol y la galería del horror de Galo…",
-   "fuente": "Babelia (El País)",
-   "url": "https://elpais.com/babelia/2026-12-26/los-siete-libros-de-la-semana-una-novela-odiada-por-los-nazis-y-dos-museos-inventados-la-pinacoteca-ideal-de-rafael-argullol-y-la-galeria-del-horror-de-galo-ghigliotto.html",
-   "fecha": "2026-12-26",
-   "categoria": "Noticias",
-   "resumen": "Los críticos de ‘Babelia’ reseñan lo nuevo de Peter Flamm, Carolina-Laia Puigdevall, Lawrence Weschler, Galo Ghigliotto, José Ramón Montero, Juan Manuel Bonet y Rafael Argullol"
   },
   {
    "titulo": "Canciones con historia: «Hunting the Wren», de Lankum",
